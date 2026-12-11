@@ -104,6 +104,46 @@ async function buscarLeiNoPlanalto(numero, ano) {
   return { urlIndice, achado };
 }
 
+// URL do artigo com Text Fragment (compartilhada por popup e omnibox)
+function montarUrlArtigo(urlLei, artigoStr) {
+  if (!artigoStr) return urlLei;
+  let buscaStr = artigoStr.toString().trim();
+  const faixa = buscaStr.match(/^(\d+(?:-[A-Z])?)\s+a\s+/i); // "337-A a 337-D" → primeiro
+  if (faixa) buscaStr = faixa[1];
+  const num = parseInt(buscaStr, 10);
+  if (num > 0 && num <= 9 && !buscaStr.includes('º')) buscaStr += 'º';
+  if (buscaStr.includes('-') || buscaStr.includes('º')) {
+    return `${urlLei}#:~:text=${encodeURIComponent('Art. ' + buscaStr)}`;
+  }
+  // Traço (CP) e ponto (demais leis): o Chrome usa o primeiro que encontrar
+  return `${urlLei}#:~:text=${encodeURIComponent(`Art. ${buscaStr} -`)}&text=${encodeURIComponent(`Art. ${buscaStr}.`)}`;
+}
+
+// Interpreta o texto digitado após a palavra-chave "lei" na barra de endereço.
+//   "cp 121" · "cpp art 28-A" · "9099/95 art 89" · "9099 1995 89" · "15580/2026"
+function interpretarComando(texto) {
+  const t = String(texto || '').trim().replace(/\s+/g, ' ');
+  if (!t) return null;
+  const artigoDe = (resto) => {
+    const m = (resto || '').match(/^(?:art(?:igo)?s?\.?\s*)?(\d+(?:-[A-Za-z])?)/i);
+    return m ? m[1].replace(/-([a-z])$/, (_, l) => '-' + l.toUpperCase()) : null;
+  };
+  const anoCompleto = (a) => {
+    let n = parseInt(a, 10);
+    if (a.length <= 2) n += (n <= 30 ? 2000 : 1900);
+    return n;
+  };
+  // Lei por número: "9099/95", "9.099/1995", "9099 1995"
+  let m = t.match(/^(?:lei\s+)?(\d[\d.]*)\s*(?:\/|\s)\s*(\d{2}|\d{4})\b\s*(.*)$/i);
+  if (m && m[1].replace(/\D/g, '').length >= 3) {
+    return { tipo: 'numero', numero: m[1].replace(/\D/g, ''), ano: anoCompleto(m[2]), artigo: artigoDe(m[3]) };
+  }
+  // Lei por sigla cadastrada: "cp 121", "cpp art 28-A", "eca"
+  m = t.match(/^([A-Za-zÀ-ú][\wÀ-ú]*)\s*(.*)$/);
+  if (m) return { tipo: 'sigla', sigla: m[1].toUpperCase(), artigo: artigoDe(m[2]) };
+  return null;
+}
+
 if (typeof module !== 'undefined') {
-  module.exports = { urlIndiceAno, encontrarLeiNoIndice, sugestaoCadastro, formatarNumero, limparTexto };
+  module.exports = { urlIndiceAno, encontrarLeiNoIndice, sugestaoCadastro, formatarNumero, limparTexto, montarUrlArtigo, interpretarComando };
 }

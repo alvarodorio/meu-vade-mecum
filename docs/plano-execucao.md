@@ -66,8 +66,12 @@ Status possíveis: `[ ]` pendente · `[→]` em andamento · `[x]` concluído
 
 ## v4.3 — Atalho na barra de endereço (`chrome.omnibox`)
 
-- [ ] Ex.: `lei 9504 art 11` abre direto o artigo
-- [ ] Commit + CHANGELOG.md
+- [x] Palavra-chave `lei` na barra de endereço: `lei cp 121`, `lei cpp art 28-A`, `lei 9099/95 art 89`, `lei 15580/2026`
+- [x] Lei cadastrada abre direto; número/ano não cadastrado é descoberto no Planalto na hora (sem resposta → abre o índice do ano)
+- [x] Lógica do link do artigo unificada em `montarUrlArtigo()` (popup e omnibox)
+- [x] Testes do interpretador no Node
+- [x] Commit + CHANGELOG.md
+- [ ] **Alvaro:** recarregar a extensão (↻) e testar digitando `lei` + espaço na barra de endereço
 
 ## v4.4 — Verificador de links (aba Gerenciar)
 
