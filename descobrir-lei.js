@@ -59,6 +59,7 @@ function encontrarLeiNoIndice(html, numero, urlIndice) {
       .replace(/Publicad[ao] no D\.?O\.?U\.? de [\d.]+(?:\s*\([^)]*\))?/gi, '')
       .replace(/Mensagem de veto/gi, '')
       .replace(/\s+/g, ' ')
+      .replace(/^[\s.,\d()]+/, '')  // sobra de data quebrada por tags (ex.: ".12.2026 Institui...")
       .trim();
 
     return { url: new URL(m[1], urlIndice).href, rotulo, ementa };
