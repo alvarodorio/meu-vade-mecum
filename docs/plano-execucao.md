@@ -60,7 +60,8 @@ Status possíveis: `[ ]` pendente · `[→]` em andamento · `[x]` concluído
 - [x] Permissão de host `planalto.gov.br`; rede só no clique, uma requisição por busca
 - [x] Testes das funções puras no Node (padrões de URL por ano, links relativos e em maiúsculas, número inexistente)
 - [x] Commit + CHANGELOG.md
-- [ ] **Alvaro:** testar no Chrome com 10826/2003, 9099/1995, 15580/2026 e um número inexistente (o Chrome vai pedir para aceitar a nova permissão de site)
+- [x] Lógica validada contra o Planalto real em 11/12/2026 (10826/2003, 9099/1995, 15580/2026: link 200; 99999/2020: não encontrada)
+- [ ] **Alvaro:** testar pelo popup após recarregar a extensão
 - [ ] Depois: suportar Lei Complementar, Decreto e Decreto-Lei (outros índices)
 
 ## v4.3 — Atalho na barra de endereço (`chrome.omnibox`)
