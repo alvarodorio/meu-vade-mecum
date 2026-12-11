@@ -7,7 +7,7 @@ const defaultLeis = [
   { sigla: "LGPD",nome: "LGPD",                        url: "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",    limite: 65   },
   { sigla: "CF",  nome: "Constituição Federal",        url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",        limite: 250  },
   { sigla: "ECA", nome: "Estatuto da Criança e do Adolescente", url: "https://www.planalto.gov.br/ccivil_03/leis/l8069.htm",                      limite: 267  },
-  { sigla: "ED",  nome: "Estatuto do Desarmamento",    url: "https://www.planalto.gov.br/ccivil_03/leis/2003/l10826.htm",                         limite: 37   }
+  { sigla: "ED",  nome: "Estatuto do Desarmamento",    url: "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",                        limite: 37   }
 ];
 
 // Mapeamento de texto "Vide" que aponta para nome de lei → sigla cadastrada
@@ -33,6 +33,13 @@ document.addEventListener('DOMContentLoaded', () => {
           minhasLeis.push(def);
           changed = true;
         }
+      });
+      // Migração: corrige URLs padrão conhecidas como quebradas (ex.: ED l10826.htm → 404)
+      const URLS_CORRIGIDAS = {
+        'https://www.planalto.gov.br/ccivil_03/leis/2003/l10826.htm': 'https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm'
+      };
+      minhasLeis.forEach(l => {
+        if (URLS_CORRIGIDAS[l.url]) { l.url = URLS_CORRIGIDAS[l.url]; changed = true; }
       });
       if (changed) salvarNoStorage();
     }
@@ -235,7 +242,9 @@ function renderizarResultadosIndice(lista) {
             const lei = minhasLeis.find(l => l.sigla.toUpperCase() === sigla.toUpperCase());
             if (lei) { chrome.tabs.create({ url: lei.url }); return; }
           }
-          buscarNoIndice(alvo);
+          const existeNoIndice = indiceRemissivo.some(i => i.termo.toLowerCase().startsWith(alvo.toLowerCase()));
+          if (existeNoIndice) { buscarNoIndice(alvo); return; }
+          mostrarAvisoVide(alvo);
         };
       } else {
         btn.className = 'btn-artigo';
@@ -248,6 +257,17 @@ function renderizarResultadosIndice(lista) {
     div.appendChild(divArts);
     container.appendChild(div);
   });
+}
+
+// Aviso para "Vide" que aponta para lei não cadastrada e sem termo no índice
+function mostrarAvisoVide(alvo) {
+  const container = document.getElementById('resultados-indice');
+  const aviso = document.createElement('div');
+  aviso.className = 'aviso-vide';
+  aviso.style.cssText = 'background:#fef3c7; border:1px solid #f59e0b; padding:8px; margin:6px 0; border-radius:4px; font-size:12px;';
+  aviso.textContent = `Remissão para "${alvo}": essa lei ainda não está cadastrada na extensão. Cadastre-a na aba Gerenciar para navegar até ela.`;
+  container.prepend(aviso);
+  setTimeout(() => aviso.remove(), 6000);
 }
 
 // --- TELA 3: GERENCIAR E IMPORTAR ---

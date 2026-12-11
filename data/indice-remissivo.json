@@ -168,7 +168,7 @@
   {
     "termo": "ABSOLVIÇÃO > apelação; absolvição procedimento comum",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CPP",
     "artigos": [
       "593"
     ]
@@ -176,7 +176,7 @@
   {
     "termo": "ABSOLVIÇÃO > apelação; absolvição sumária Júri",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CPP",
     "artigos": [
       "416"
     ]
@@ -332,12 +332,6 @@
     "artigos": [
       "61"
     ]
-  },
-  {
-    "termo": "ABUSO DE AUTORIDADE > crime",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "LC 64/1990",
-    "artigos": []
   },
   {
     "termo": "ABUSO DE AUTORIDADE > crime",
@@ -511,16 +505,10 @@
   {
     "termo": "AÇÃO DECLARATÓRIA DE CONSTITUCIONALIDADE — ADECON > eficácia e efeito",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "102"
     ]
-  },
-  {
-    "termo": "AÇÃO DECLARATÓRIA DE CONSTITUCIONALIDADE — ADECON > eficácia e efeito",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
   },
   {
     "termo": "AÇÃO DECLARATÓRIA DE CONSTITUCIONALIDADE — ADECON > legitimados",
@@ -533,16 +521,10 @@
   {
     "termo": "AÇÃO DECLARATÓRIA DE CONSTITUCIONALIDADE — ADECON > processo e julgamento",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "102"
     ]
-  },
-  {
-    "termo": "AÇÃO DECLARATÓRIA DE CONSTITUCIONALIDADE — ADECON > processo e julgamento",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
   },
   {
     "termo": "AÇÃO DIRETA DE INCONSTITUCIONALIDADE — ADIN > citação do Advogado-Geral da União",
@@ -721,7 +703,7 @@
   {
     "termo": "AÇÃO PENAL > direito do consumidor",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CDC",
     "artigos": [
       "80"
     ]
@@ -1151,7 +1133,7 @@
   {
     "termo": "AÇÃO PENAL PRIVADA > crimes contra a honra",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CP",
     "artigos": [
       "145"
     ]
@@ -1279,7 +1261,7 @@
   {
     "termo": "AÇÃO PENAL PÚBLICA CONDICIONADA > crimes contra a honra",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CP",
     "artigos": [
       "145"
     ]
@@ -1303,7 +1285,7 @@
   {
     "termo": "AÇÃO PENAL PÚBLICA CONDICIONADA > estelionato",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CP",
     "artigos": [
       "171"
     ]
@@ -1327,7 +1309,7 @@
   {
     "termo": "AÇÃO PENAL PÚBLICA CONDICIONADA > Invasão de dispositivo Informático",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CP",
     "artigos": [
       "154-A"
     ]
@@ -1493,14 +1475,6 @@
     ]
   },
   {
-    "termo": "ACORDO DE NÃO PERSECUÇÃO PENAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "28-A"
-    ]
-  },
-  {
     "termo": "ACORDO DE NÃO PERSECUÇÃO PENAL > antecedentes criminais; não cabimento",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
@@ -1623,7 +1597,7 @@
   {
     "termo": "ACORDO DE NÃO PERSECUÇÃO PENAL > vedação",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CPP",
     "artigos": [
       "28-A"
     ]
@@ -2090,12 +2064,6 @@
   {
     "termo": "ADOLESCENTE",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "Lei 8.069/1990",
-    "artigos": []
-  },
-  {
-    "termo": "ADOLESCENTE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "STJ",
     "artigos": [
       "Súm. 108"
@@ -2240,40 +2208,10 @@
   {
     "termo": "ADVOGADO > Estatuto",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "Lei 8.906/1994",
-    "artigos": []
-  },
-  {
-    "termo": "ADVOGADO > Estatuto",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "STJ",
     "artigos": [
       "Súm. 115",
       "Súm. 226"
-    ]
-  },
-  {
-    "termo": "ADVOGADO > independência",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "2"
-    ]
-  },
-  {
-    "termo": "ADVOGADO > independência",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "8"
-    ]
-  },
-  {
-    "termo": "ADVOGADO > independência",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "11"
     ]
   },
   {
@@ -2311,16 +2249,10 @@
   {
     "termo": "ADVOGADO > quinto constitucional",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "94"
     ]
-  },
-  {
-    "termo": "ADVOGADO > quinto constitucional",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
   },
   {
     "termo": "ADVOGADO > súmula vinculante",
@@ -2405,7 +2337,7 @@
   {
     "termo": "AGRAVANTES > direito do consumidor",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CDC",
     "artigos": [
       "76"
     ]
@@ -2470,7 +2402,7 @@
   {
     "termo": "AGRESSÃO",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CP",
     "artigos": [
       "25"
     ]
@@ -2780,7 +2712,7 @@
   {
     "termo": "ANISTIA > dirigentes e representantes sindicais",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "8"
     ]
@@ -2788,7 +2720,7 @@
   {
     "termo": "ANISTIA > efeitos financeiros",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "8"
     ]
@@ -2812,7 +2744,7 @@
   {
     "termo": "ANISTIA > servidores públicos civis",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "8"
     ]
@@ -2820,7 +2752,7 @@
   {
     "termo": "ANISTIA > STF",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "9"
     ]
@@ -2828,7 +2760,7 @@
   {
     "termo": "ANISTIA > trabalhadores do setor privado",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "8"
     ]
@@ -2852,7 +2784,7 @@
   {
     "termo": "ANTECEDENTES",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "5"
     ]
@@ -3136,7 +3068,7 @@
   {
     "termo": "APREENSÃO",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "5"
     ]
@@ -3146,14 +3078,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": []
-  },
-  {
-    "termo": "APREENSÃO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "240"
-    ]
   },
   {
     "termo": "APREENSÃO",
@@ -3342,7 +3266,7 @@
   {
     "termo": "ARMA DE FOGO > regulamento",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "Dec. 9.847/2019",
+    "lei": "Dec. 11.615/2023",
     "artigos": []
   },
   {
@@ -3672,7 +3596,7 @@
   {
     "termo": "ASSISTENTE DO MINISTÉRIO PÚBLICO (ASSISTENTE DA ACUSAÇÃO) > não habilitado",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CPP",
     "artigos": [
       "598"
     ]
@@ -3866,7 +3790,7 @@
   {
     "termo": "ATO(S) > abusivo; direito do consumidor",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CDC",
     "artigos": [
       "28"
     ]
@@ -3874,7 +3798,7 @@
   {
     "termo": "ATO(S) > exceção",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "8"
     ]
@@ -4359,10 +4283,16 @@
   {
     "termo": "AUTORIA DO CRIME > absolvição",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CPP",
     "artigos": [
       "386"
     ]
+  },
+  {
+    "termo": "AUTORIA DO CRIME > absolvição sumária",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "CPP",
+    "artigos": []
   },
   {
     "termo": "AUTORIA DO CRIME > confissão; atenuante da pena",
@@ -4375,7 +4305,7 @@
   {
     "termo": "AUTORIA DO CRIME > impronúncia",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CPP",
     "artigos": [
       "414"
     ]
@@ -4757,12 +4687,6 @@
     ]
   },
   {
-    "termo": "AUXÍLIO > impunibilidade",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPM",
-    "artigos": []
-  },
-  {
     "termo": "AVALIAÇÃO > de coisas destruídas, deterioradas ou que constituam produto do crime",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
@@ -5085,16 +5009,10 @@
   {
     "termo": "“BRASILEIRO” OU “NACIONAL” > cargos privativos de brasileiros natos",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "12"
     ]
-  },
-  {
-    "termo": "“BRASILEIRO” OU “NACIONAL” > cargos privativos de brasileiros natos",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
   },
   {
     "termo": "“BRASILEIRO” OU “NACIONAL” > cargos privativos",
@@ -5211,7 +5129,7 @@
   {
     "termo": "“BRASILEIRO” OU “NACIONAL” > nascido no estrangeiro e registrado em repartição diplomática ou consular brasileira",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "95"
     ]
@@ -5373,7 +5291,7 @@
   {
     "termo": "BUSCA > inviolabilidade de domicílio",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "5"
     ]
@@ -5477,7 +5395,7 @@
   {
     "termo": "CADEIA DE CUSTÓDIA",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CPP",
     "artigos": [
       "158-A a 158-F"
     ]
@@ -5509,7 +5427,7 @@
   {
     "termo": "CALAMIDADE PÚBLICA > empréstimo compulsório",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "34"
     ]
@@ -5541,7 +5459,7 @@
   {
     "termo": "CALÚNIA > ação penal",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
+    "lei": "STF",
     "artigos": [
       "Súm. 714"
     ]
@@ -5953,16 +5871,10 @@
   {
     "termo": "CARTA ROGATÓRIA",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "105"
     ]
-  },
-  {
-    "termo": "CARTA ROGATÓRIA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
   },
   {
     "termo": "CARTA ROGATÓRIA",
@@ -6263,7 +6175,7 @@
   {
     "termo": "CASA > inviolabilidade",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "5"
     ]
@@ -6508,7 +6420,7 @@
   {
     "termo": "CIDADANIA (CIDADÃO) > direito a um exemplar da CF",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "64"
     ]
@@ -6548,16 +6460,10 @@
   {
     "termo": "CIDADANIA (CIDADÃO) > legislação",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "22"
     ]
-  },
-  {
-    "termo": "CIDADANIA (CIDADÃO) > legislação",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
   },
   {
     "termo": "CIDADANIA (CIDADÃO) > prerrogativas para o mandado de injunção",
@@ -6590,6 +6496,12 @@
     "artigos": [
       "30"
     ]
+  },
+  {
+    "termo": "CIRCUNSTÂNCIAS JUDICIAIS",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "CF",
+    "artigos": []
   },
   {
     "termo": "CIRCUNSTÂNCIAS JUDICIAIS",
@@ -6774,7 +6686,7 @@
   {
     "termo": "CITAÇÃO(ÕES) > por edital; suspensão do processo e da prescrição",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CPP",
     "artigos": [
       "366"
     ]
@@ -7068,6 +6980,12 @@
     ]
   },
   {
+    "termo": "CÓDIGO DE TRÂNSITO BRASILEIRO",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "Lei 9503/97",
+    "artigos": []
+  },
+  {
     "termo": "CÓDIGO PENAL > alterações",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "Lei 7.209/1984",
@@ -7257,14 +7175,6 @@
     ]
   },
   {
-    "termo": "COMISSÃO PARLAMENTAR DE INQUÉRITO – CPI",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "58"
-    ]
-  },
-  {
     "termo": "COMISSÃO PARLAMENTAR DE INQUÉRITO – CPI > criação",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
@@ -7275,7 +7185,7 @@
   {
     "termo": "COMISSÃO PARLAMENTAR DE INQUÉRITO – CPI > mista",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "26"
     ]
@@ -7486,7 +7396,7 @@
   {
     "termo": "COMPETÊNCIA > limite territorial incerto",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CPP",
     "artigos": [
       "70"
     ]
@@ -7820,13 +7730,73 @@
     ]
   },
   {
+    "termo": "COMPETÊNCIA POR PRERROGATIVA DE FUNÇÃO > Advogado-Geral da União",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "CF",
+    "artigos": []
+  },
+  {
+    "termo": "COMPETÊNCIA POR PRERROGATIVA DE FUNÇÃO > Chefes de Missão diplomática de caráter permanente",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "CF",
+    "artigos": []
+  },
+  {
+    "termo": "COMPETÊNCIA POR PRERROGATIVA DE FUNÇÃO > Comandantes da Marinha, do Exército e da Aeronáutica",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "CF",
+    "artigos": []
+  },
+  {
+    "termo": "COMPETÊNCIA POR PRERROGATIVA DE FUNÇÃO > Deputados Federais",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "CF",
+    "artigos": []
+  },
+  {
+    "termo": "COMPETÊNCIA POR PRERROGATIVA DE FUNÇÃO > Desembargadores dos Tribunais de Justiça dos Estados e do Distrito Federal",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "CF",
+    "artigos": []
+  },
+  {
+    "termo": "COMPETÊNCIA POR PRERROGATIVA DE FUNÇÃO > Desembargadores Federais",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "CF",
+    "artigos": []
+  },
+  {
+    "termo": "COMPETÊNCIA POR PRERROGATIVA DE FUNÇÃO > Governador do Estado",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "CF",
+    "artigos": []
+  },
+  {
     "termo": "COMPETÊNCIA POR PRERROGATIVA DE FUNÇÃO > Juízes Estaduais e do Distrito Federal, Juízes de Direito do Juízo Militar",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
     "artigos": []
   },
   {
+    "termo": "COMPETÊNCIA POR PRERROGATIVA DE FUNÇÃO > Juízes Federais, da Justiça Militar e da Justiça do Trabalho",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "CF",
+    "artigos": []
+  },
+  {
     "termo": "COMPETÊNCIA POR PRERROGATIVA DE FUNÇÃO > Membros do Ministério Público da União (MPM/MPT/MPDFT/MPF) que atuam na 1ª instância",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "CF",
+    "artigos": []
+  },
+  {
+    "termo": "COMPETÊNCIA POR PRERROGATIVA DE FUNÇÃO > Membros do Ministério Público da União que oficiam perante tribunais",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "CF",
+    "artigos": []
+  },
+  {
+    "termo": "COMPETÊNCIA POR PRERROGATIVA DE FUNÇÃO > Membros do Tribunal de Contas da União",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
     "artigos": []
@@ -7844,15 +7814,63 @@
     "artigos": []
   },
   {
+    "termo": "COMPETÊNCIA POR PRERROGATIVA DE FUNÇÃO > Contas dos Municípios",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "CF",
+    "artigos": []
+  },
+  {
+    "termo": "COMPETÊNCIA POR PRERROGATIVA DE FUNÇÃO > Membros dos Tribunais Superiores (STJ/TSE/STM/TST)",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "CF",
+    "artigos": []
+  },
+  {
+    "termo": "COMPETÊNCIA POR PRERROGATIVA DE FUNÇÃO > Ministros de Estado",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "CF",
+    "artigos": []
+  },
+  {
+    "termo": "COMPETÊNCIA POR PRERROGATIVA DE FUNÇÃO > Ministros do STF",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "CF",
+    "artigos": []
+  },
+  {
     "termo": "COMPETÊNCIA POR PRERROGATIVA DE FUNÇÃO > Prefeitos",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "STJ",
     "artigos": [
       "Súm. 208"
     ]
   },
   {
+    "termo": "COMPETÊNCIA POR PRERROGATIVA DE FUNÇÃO > Presidente da República",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "CF",
+    "artigos": []
+  },
+  {
+    "termo": "COMPETÊNCIA POR PRERROGATIVA DE FUNÇÃO > Procurador-Geral da República",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "CF",
+    "artigos": []
+  },
+  {
     "termo": "COMPETÊNCIA POR PRERROGATIVA DE FUNÇÃO > Procurador-Geral de Justiça",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "CF",
+    "artigos": []
+  },
+  {
+    "termo": "COMPETÊNCIA POR PRERROGATIVA DE FUNÇÃO > Senadores",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "CF",
+    "artigos": []
+  },
+  {
+    "termo": "COMPETÊNCIA POR PRERROGATIVA DE FUNÇÃO > Vice-Presidente da República",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
     "artigos": []
@@ -7988,7 +8006,7 @@
   {
     "termo": "CONCURSO DE CRIMES > crime continuado",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CP",
     "artigos": [
       "71"
     ]
@@ -8388,7 +8406,7 @@
   {
     "termo": "CONDUÇÃO > [ILEGÍVEL]",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "5"
     ]
@@ -8791,21 +8809,7 @@
   {
     "termo": "CONSELHO DA REPÚBLICA > estado de defesa",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "90"
-    ]
-  },
-  {
-    "termo": "CONSELHO DA REPÚBLICA > estado de defesa",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
-    "artigos": []
-  },
-  {
-    "termo": "CONSELHO DA REPÚBLICA > estado de sítio",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
     "artigos": [
       "90"
     ]
@@ -8814,7 +8818,9 @@
     "termo": "CONSELHO DA REPÚBLICA > estado de sítio",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
-    "artigos": []
+    "artigos": [
+      "90"
+    ]
   },
   {
     "termo": "CONSELHO DA REPÚBLICA > instituições democráticas",
@@ -9186,12 +9192,6 @@
     "termo": "CONSTITUCIONALIDADE > ADC",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "STF",
-    "artigos": []
-  },
-  {
-    "termo": "CONSTITUCIONALIDADE > ADC",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
     "artigos": [
       "SV 29"
     ]
@@ -9199,7 +9199,7 @@
   {
     "termo": "CONSTITUIÇÃO ESTADUAL > Elaboração",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "11"
     ]
@@ -9223,7 +9223,7 @@
   {
     "termo": "CONSTITUIÇÃO FEDERAL > decretos-leis",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "25"
     ]
@@ -9231,7 +9231,7 @@
   {
     "termo": "CONSTITUIÇÃO FEDERAL > edição popular do texto",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "64"
     ]
@@ -9271,7 +9271,7 @@
   {
     "termo": "CONSTITUIÇÃO FEDERAL > manutenção, defesa e cumprimento",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "1"
     ]
@@ -9279,7 +9279,7 @@
   {
     "termo": "CONSTITUIÇÃO FEDERAL > revisão",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "3"
     ]
@@ -9287,7 +9287,7 @@
   {
     "termo": "CONSTITUIÇÃO FEDERAL > revogação de dispositivos legais",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "25"
     ]
@@ -9413,12 +9413,6 @@
     "artigos": [
       "Súm. 560"
     ]
-  },
-  {
-    "termo": "CONTRABANDO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "STJ",
-    "artigos": []
   },
   {
     "termo": "CONTRABANDO",
@@ -9649,16 +9643,10 @@
   {
     "termo": "CORRESPONDÊNCIA > inviolabilidade",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "139"
     ]
-  },
-  {
-    "termo": "CORRESPONDÊNCIA > inviolabilidade",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
   },
   {
     "termo": "CORRESPONDÊNCIA > sigilo",
@@ -9735,7 +9723,7 @@
   {
     "termo": "CORRUPÇÃO PASSIVA",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CP",
     "artigos": [
       "317"
     ]
@@ -9783,16 +9771,10 @@
   {
     "termo": "CRIANÇA > assistência social",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "203"
     ]
-  },
-  {
-    "termo": "CRIANÇA > assistência social",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
   },
   {
     "termo": "CRIANÇA > crime cometido contra; agravante da pena",
@@ -10005,7 +9987,7 @@
   {
     "termo": "CRIME IMPOSSÍVEL > absolvição",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CPP",
     "artigos": [
       "386"
     ]
@@ -10013,7 +9995,7 @@
   {
     "termo": "CRIME IMPOSSÍVEL > absolvição sumária",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CPP",
     "artigos": [
       "397"
     ]
@@ -10021,7 +10003,7 @@
   {
     "termo": "CRIME IMPOSSÍVEL > absolvição sumária",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CPP",
     "artigos": [
       "415"
     ]
@@ -10441,7 +10423,7 @@
   {
     "termo": "CRIME(S) > contra as relações de consumo",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CDC",
     "artigos": [
       "61",
       "62",
@@ -10462,7 +10444,7 @@
   {
     "termo": "CRIME(S) > disposições",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CDC",
     "artigos": [
       "61",
       "62",
@@ -10898,16 +10880,10 @@
   {
     "termo": "CRIME(S) > militar",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "124"
     ]
-  },
-  {
-    "termo": "CRIME(S) > militar",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
   },
   {
     "termo": "CRIME(S) > militares próprios; não consideração para efeitos de reincidência",
@@ -11064,16 +11040,10 @@
   {
     "termo": "CRIME(S) > responsabilidade dos membro do Ministério Público da União",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "105"
     ]
-  },
-  {
-    "termo": "CRIME(S) > responsabilidade dos membro do Ministério Público da União",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
   },
   {
     "termo": "CRIME(S) > responsabilidade dos Ministro de Estado",
@@ -11102,16 +11072,10 @@
   {
     "termo": "CRIME(S) > revisão criminal e ação rescisória",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "102"
     ]
-  },
-  {
-    "termo": "CRIME(S) > revisão criminal e ação rescisória",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
   },
   {
     "termo": "CRIME(S) > Senador",
@@ -12342,12 +12306,6 @@
   {
     "termo": "CRIMES CONTRA A ECONOMIA POPULAR",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "Lei 1.521/1951",
-    "artigos": []
-  },
-  {
-    "termo": "CRIMES CONTRA A ECONOMIA POPULAR",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "STF",
     "artigos": [
       "Súm. 498"
@@ -13152,7 +13110,7 @@
   {
     "termo": "CRIMES CONTRA A PAZ PÚBLICA > milícia privada",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CP",
     "artigos": [
       "288-A"
     ]
@@ -13514,12 +13472,6 @@
     "termo": "CRIMES CONTRA AS CRIANÇAS E ADOLESCENTES",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "Lei 8.069/1990",
-    "artigos": []
-  },
-  {
-    "termo": "CRIMES CONTRA AS CRIANÇAS E ADOLESCENTES",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
     "artigos": [
       "225 a 244-B"
     ]
@@ -13591,7 +13543,7 @@
   {
     "termo": "CRIMES CONTRA A VIDA",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CPP",
     "artigos": [
       "74"
     ]
@@ -14930,7 +14882,7 @@
   {
     "termo": "CRIME HABITUAL",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CP",
     "artigos": [
       "282"
     ]
@@ -14938,7 +14890,7 @@
   {
     "termo": "CRIME HABITUAL > Casa de Prostituição",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CP",
     "artigos": [
       "229"
     ]
@@ -14946,7 +14898,7 @@
   {
     "termo": "CRIME HABITUAL",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CP",
     "artigos": [
       "284"
     ]
@@ -14954,13 +14906,7 @@
   {
     "termo": "CRIMES HEDIONDOS",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "Lei 8.072/1990",
-    "artigos": []
-  },
-  {
-    "termo": "CRIMES HEDIONDOS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "STF",
     "artigos": [
       "Súm. 697",
       "Súm. 698"
@@ -15401,7 +15347,7 @@
   {
     "termo": "CRIMES PERMANENTES",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CP",
     "artigos": [
       "149",
       "159"
@@ -16615,30 +16561,18 @@
   {
     "termo": "DEFENSORIA PÚBLICA > Territórios",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "21"
     ]
   },
   {
-    "termo": "DEFENSORIA PÚBLICA > Territórios",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
-  },
-  {
     "termo": "DEFENSORIA PÚBLICA > União",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "48"
     ]
-  },
-  {
-    "termo": "DEFENSORIA PÚBLICA > União",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
   },
   {
     "termo": "DEFENSORIA PÚBLICA > vantagens",
@@ -17251,7 +17185,7 @@
   {
     "termo": "DESARMAMENTO > regulamento",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "Dec. 9.847/2019",
+    "lei": "Dec. 11.615/2023",
     "artigos": []
   },
   {
@@ -17497,7 +17431,7 @@
   {
     "termo": "DESEMBARGADOR(ES) > processo e julgamento dos desembargadores; competência",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "86"
     ]
@@ -18042,16 +17976,10 @@
   {
     "termo": "DIREITO > prestações",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "5"
     ]
-  },
-  {
-    "termo": "DIREITO > prestações",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
   },
   {
     "termo": "DIREITO > processual",
@@ -18072,16 +18000,10 @@
   {
     "termo": "DIREITO > reunião e associação",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "5"
     ]
-  },
-  {
-    "termo": "DIREITO > reunião e associação",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
   },
   {
     "termo": "DIREITO > reunião",
@@ -18434,16 +18356,10 @@
   {
     "termo": "DIREITOS E DEVERES INDIVIDUAIS E COLETIVOS > inviolabilidade do sigilo de correspondência",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "5"
     ]
-  },
-  {
-    "termo": "DIREITOS E DEVERES INDIVIDUAIS E COLETIVOS > inviolabilidade do sigilo de correspondência",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
   },
   {
     "termo": "DIREITOS E DEVERES INDIVIDUAIS E COLETIVOS > irretroatividade da lei penal",
@@ -18616,16 +18532,10 @@
   {
     "termo": "DIREITOS E DEVERES INDIVIDUAIS E COLETIVOS > pena",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "5"
     ]
-  },
-  {
-    "termo": "DIREITOS E DEVERES INDIVIDUAIS E COLETIVOS > pena",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
   },
   {
     "termo": "DIREITOS E DEVERES INDIVIDUAIS E COLETIVOS > penas cruéis",
@@ -18670,16 +18580,10 @@
   {
     "termo": "DIREITOS E DEVERES INDIVIDUAIS E COLETIVOS > prisão",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "5"
     ]
-  },
-  {
-    "termo": "DIREITOS E DEVERES INDIVIDUAIS E COLETIVOS > prisão",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
   },
   {
     "termo": "DIREITOS E DEVERES INDIVIDUAIS E COLETIVOS > prova",
@@ -18892,7 +18796,7 @@
   {
     "termo": "DIREITOS HUMANOS > Tribunal Internacional",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "7"
     ]
@@ -19098,16 +19002,10 @@
   {
     "termo": "DISTRITO FEDERAL > Ministério Público",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "22"
     ]
-  },
-  {
-    "termo": "DISTRITO FEDERAL > Ministério Público",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
   },
   {
     "termo": "DISTRITO FEDERAL > polícia civil e militar",
@@ -19128,7 +19026,7 @@
   {
     "termo": "DISTRITO FEDERAL > precatório",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "97"
     ]
@@ -20186,7 +20084,7 @@
   {
     "termo": "ENTIDADE > educacional",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "61"
     ]
@@ -20691,16 +20589,10 @@
   {
     "termo": "ESTADO DE DEFESA > decretação ou prorrogação",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "21"
     ]
-  },
-  {
-    "termo": "ESTADO DE DEFESA > decretação ou prorrogação",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
   },
   {
     "termo": "ESTADO DE DEFESA > designação de comissão",
@@ -20777,16 +20669,10 @@
   {
     "termo": "ESTADO DE DEFESA > medidas coercitivas",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "136"
     ]
-  },
-  {
-    "termo": "ESTADO DE DEFESA > medidas coercitivas",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
   },
   {
     "termo": "ESTADO DE DEFESA > ocupação e uso temporário de bens e serviços públicos e privados",
@@ -20807,7 +20693,7 @@
   {
     "termo": "ESTADO DE DEFESA > prorrogação",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "136"
     ]
@@ -20944,12 +20830,6 @@
     "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > advogado empregado",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "Lei 8.906/1994",
-    "artigos": []
-  },
-  {
-    "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > advogado empregado",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
     "artigos": [
       "18",
       "19",
@@ -20961,12 +20841,6 @@
     "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > atividade",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "Lei 8.906/1994",
-    "artigos": []
-  },
-  {
-    "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > atividade",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
     "artigos": [
       "1"
     ]
@@ -20975,12 +20849,6 @@
     "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > cargo de conselheiro ou membro de diretoria; exercício gratuito e obrigatório",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "Lei 8.906/1994",
-    "artigos": []
-  },
-  {
-    "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > cargo de conselheiro ou membro de diretoria; exercício gratuito e obrigatório",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
     "artigos": [
       "66"
     ]
@@ -20989,12 +20857,6 @@
     "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > competência para fazer cobrar dos inscritos contribuições; preços de serviços e multas",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "Lei 8.906/1994",
-    "artigos": []
-  },
-  {
-    "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > competência para fazer cobrar dos inscritos contribuições; preços de serviços e multas",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
     "artigos": [
       "47"
     ]
@@ -21003,12 +20865,6 @@
     "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > contribuição anual; isenção de contribuição sindical",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "Lei 8.906/1994",
-    "artigos": []
-  },
-  {
-    "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > contribuição anual; isenção de contribuição sindical",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
     "artigos": [
       "47"
     ]
@@ -21017,12 +20873,6 @@
     "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > da caixa de assistência dos advogados",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "Lei 8.906/1994",
-    "artigos": []
-  },
-  {
-    "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > da caixa de assistência dos advogados",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
     "artigos": [
       "47"
     ]
@@ -21031,12 +20881,6 @@
     "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > das eleições e do mandato",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "Lei 8.906/1994",
-    "artigos": []
-  },
-  {
-    "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > das eleições e do mandato",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
     "artigos": [
       "61",
       "62",
@@ -21051,12 +20895,6 @@
     "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > direito do advogado",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "Lei 8.906/1994",
-    "artigos": []
-  },
-  {
-    "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > direito do advogado",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
     "artigos": [
       "6"
     ]
@@ -21065,12 +20903,6 @@
     "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > disposições gerais e transitórias",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "Lei 8.906/1994",
-    "artigos": []
-  },
-  {
-    "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > disposições gerais e transitórias",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
     "artigos": [
       "78",
       "79",
@@ -21088,12 +20920,6 @@
     "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > do Conselho Federal",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "Lei 8.906/1994",
-    "artigos": []
-  },
-  {
-    "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > do Conselho Federal",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
     "artigos": [
       "51",
       "52",
@@ -21106,12 +20932,6 @@
     "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > do Conselho Seccional",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "Lei 8.906/1994",
-    "artigos": []
-  },
-  {
-    "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > do Conselho Seccional",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
     "artigos": [
       "57",
       "58",
@@ -21122,12 +20942,6 @@
     "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > do processo",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "Lei 8.906/1994",
-    "artigos": []
-  },
-  {
-    "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > do processo",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
     "artigos": [
       "68",
       "69",
@@ -21145,12 +20959,6 @@
     "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > dos fins e da organização",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "Lei 8.906/1994",
-    "artigos": []
-  },
-  {
-    "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > dos fins e da organização",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
     "artigos": [
       "44",
       "45",
@@ -21165,12 +20973,6 @@
     "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > ética do advogado",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "Lei 8.906/1994",
-    "artigos": []
-  },
-  {
-    "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > ética do advogado",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
     "artigos": [
       "31",
       "32",
@@ -21181,12 +20983,6 @@
     "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > exercício; infrações disciplinares",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "Lei 8.906/1994",
-    "artigos": []
-  },
-  {
-    "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > exercício; infrações disciplinares",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
     "artigos": [
       "32",
       "33",
@@ -21205,12 +21001,6 @@
     "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > honorários advocatícios",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "Lei 8.906/1994",
-    "artigos": []
-  },
-  {
-    "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > honorários advocatícios",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
     "artigos": [
       "22",
       "23",
@@ -21223,12 +21013,6 @@
     "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > impedimentos; proibição parcial do exercício",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "Lei 8.906/1994",
-    "artigos": []
-  },
-  {
-    "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > impedimentos; proibição parcial do exercício",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
     "artigos": [
       "27",
       "28",
@@ -21240,12 +21024,6 @@
     "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > incompatibilidades; proibição total do exercício",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "Lei 8.906/1994",
-    "artigos": []
-  },
-  {
-    "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > incompatibilidades; proibição total do exercício",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
     "artigos": [
       "27",
       "28",
@@ -21257,12 +21035,6 @@
     "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > infrações e sanções disciplinares",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "Lei 8.906/1994",
-    "artigos": []
-  },
-  {
-    "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > infrações e sanções disciplinares",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
     "artigos": [
       "34",
       "35",
@@ -21280,12 +21052,6 @@
     "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > inscrição",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "Lei 8.906/1994",
-    "artigos": []
-  },
-  {
-    "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > inscrição",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
     "artigos": [
       "8"
     ]
@@ -21294,12 +21060,6 @@
     "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > processo disciplinar",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "Lei 8.906/1994",
-    "artigos": []
-  },
-  {
-    "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > processo disciplinar",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
     "artigos": [
       "70",
       "71",
@@ -21312,12 +21072,6 @@
     "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > recursos",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "Lei 8.906/1994",
-    "artigos": []
-  },
-  {
-    "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > recursos",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
     "artigos": [
       "79",
       "80"
@@ -21327,12 +21081,6 @@
     "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > subseção; disposição",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "Lei 8.906/1994",
-    "artigos": []
-  },
-  {
-    "termo": "ESTATUTO DA ADVOCACIA E A ORDEM DOS ADVOGADOS DO BRASIL - OAB > subseção; disposição",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
     "artigos": [
       "60",
       "61"
@@ -21696,7 +21444,7 @@
   {
     "termo": "ESTRANGEIRO > filhos de pai brasileiro ou mãe brasileira",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "95"
     ]
@@ -22222,16 +21970,10 @@
   {
     "termo": "EXAME DE CORPO DE DELITO > materialidade",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CPP",
     "artigos": [
       "386"
     ]
-  },
-  {
-    "termo": "EXAME DE CORPO DE DELITO > materialidade",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": []
   },
   {
     "termo": "EXAME DE CORPO DE DELITO > nulidade; falta",
@@ -22689,12 +22431,6 @@
     "artigos": [
       "415"
     ]
-  },
-  {
-    "termo": "EXECUÇÃO PENAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "Lei 7.210/1984",
-    "artigos": []
   },
   {
     "termo": "EXECUÇÃO PENAL",
@@ -23282,7 +23018,7 @@
   {
     "termo": "EXTINÇÃO DE PUNIBILIDADE",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "Lei 9.099/1995",
     "artigos": [
       "89"
     ]
@@ -23290,7 +23026,7 @@
   {
     "termo": "EXTINÇÃO DE PUNIBILIDADE",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "Lei 9.430/1996",
     "artigos": [
       "83"
     ]
@@ -23298,7 +23034,7 @@
   {
     "termo": "EXTINÇÃO DE PUNIBILIDADE",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "Lei 10.684/2003",
     "artigos": [
       "9"
     ]
@@ -23306,7 +23042,7 @@
   {
     "termo": "EXTINÇÃO DE PUNIBILIDADE",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "Lei 11.941/2009",
     "artigos": [
       "69"
     ]
@@ -23314,7 +23050,7 @@
   {
     "termo": "EXTINÇÃO DE PUNIBILIDADE",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "Lei 13.254/2016",
     "artigos": [
       "5"
     ]
@@ -25596,16 +25332,10 @@
   {
     "termo": "HABEAS CORPUS > competência dos TRFs e seus juízes",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "108"
     ]
-  },
-  {
-    "termo": "HABEAS CORPUS > competência dos TRFs e seus juízes",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
   },
   {
     "termo": "HABEAS CORPUS > competência originária do Tribunal de Apelação quando da petição",
@@ -25679,7 +25409,7 @@
   {
     "termo": "HABEAS CORPUS > decisão denegatória proferida por TJ e TRF",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "105"
     ]
@@ -25687,7 +25417,7 @@
   {
     "termo": "HABEAS CORPUS > decisão denegatória proferida por Tribunais Superiores",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "102"
     ]
@@ -26167,12 +25897,6 @@
     "artigos": [
       "5"
     ]
-  },
-  {
-    "termo": "IDENTIFICAÇÃO > criminal",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "Lei 12.037/2009",
-    "artigos": []
   },
   {
     "termo": "IDENTIFICAÇÃO > de cadáver exumado; como se procederá, em caso de dúvida",
@@ -27302,7 +27026,7 @@
   {
     "termo": "INIMPUTÁVEIS",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
+    "lei": "Lei 11.343/2006",
     "artigos": [
       "26"
     ]
@@ -27350,7 +27074,7 @@
   {
     "termo": "INJÚRIA",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CP",
     "artigos": [
       "140"
     ]
@@ -27450,7 +27174,7 @@
   {
     "termo": "INQUÉRITO CIVIL > disposições",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CDC",
     "artigos": [
       "90"
     ]
@@ -27458,7 +27182,7 @@
   {
     "termo": "INQUÉRITO CIVIL > instauração",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CDC",
     "artigos": [
       "26"
     ]
@@ -27466,7 +27190,7 @@
   {
     "termo": "INQUÉRITO CIVIL > policial",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CDC",
     "artigos": [
       "106"
     ]
@@ -27698,7 +27422,7 @@
   {
     "termo": "INSIGNIFICÂNCIA",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "Lei 50.522/2002",
     "artigos": [
       "20"
     ]
@@ -28066,14 +27790,6 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "Lei 9.296/96",
     "artigos": [
       "8"
@@ -28107,14 +27823,6 @@
     "lei": "CPP",
     "artigos": [
       "577"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > INTERPRETAÇÃO (analógica",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "3"
     ]
   },
   {
@@ -28168,14 +27876,6 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CP",
     "artigos": [
       "154-A"
@@ -28196,12 +27896,6 @@
     "artigos": [
       "62"
     ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > INVESTIGAÇÃO (ao cometimento do crime; agravante da pena",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "Lei 12.830/2013",
-    "artigos": []
   },
   {
     "termo": "INSTRUÇÃO CRIMINAL > INVESTIGAÇÃO (ao cometimento do crime; agravante da pena",
@@ -28249,14 +27943,6 @@
     "lei": "CF",
     "artigos": [
       "53"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > INVIOLABILIDADE (das pessoas",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
     ]
   },
   {
@@ -28336,14 +28022,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
     "artigos": [
-      "93"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > JUIZ (vide também AUTORIDADES JUDICIÁRIAS, JUÍZO E JURISDIÇÃO; arts. de interesse dos membros da magistratura",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
       "109"
     ]
   },
@@ -28398,14 +28076,6 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > JUIZ (vide também AUTORIDADES JUDICIÁRIAS, JUÍZO E JURISDIÇÃO; arts. de interesse dos membros da magistratura",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "93"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > JUIZ (vide também AUTORIDADES JUDICIÁRIAS, JUÍZO E JURISDIÇÃO; arts. de interesse dos membros da magistratura",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
       "3"
@@ -28446,14 +28116,6 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > JUIZADOS ESPECIAIS (criação",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "98"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > JUIZADOS ESPECIAIS (criação",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "STF",
     "artigos": [
       "Súm. 640",
@@ -28467,12 +28129,6 @@
     "artigos": [
       "82"
     ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > JUIZADOS ESPECIAIS CÍVEIS E CRIMINAIS (apelação",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "Lei 9.099/95",
-    "artigos": []
   },
   {
     "termo": "INSTRUÇÃO CRIMINAL > JUIZADOS ESPECIAIS CÍVEIS E CRIMINAIS (apelação",
@@ -28527,14 +28183,6 @@
     "artigos": [
       "Súm. 38",
       "Súm. 640"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
     ]
   },
   {
@@ -28752,14 +28400,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
-      "441"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > JURADOS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
       "443"
     ]
   },
@@ -28819,14 +28459,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
-      "436"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > JURADOS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
       "582"
     ]
   },
@@ -28867,14 +28499,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
-      "436"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > JURADOS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
       "468"
     ]
   },
@@ -28884,14 +28508,6 @@
     "lei": "CPP",
     "artigos": [
       "445"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > JURADOS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "438"
     ]
   },
   {
@@ -28975,14 +28591,6 @@
     "lei": "CPP",
     "artigos": [
       "252"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "12"
     ]
   },
   {
@@ -29078,38 +28686,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
     "artigos": [
-      "98"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > JUSTIÇA ESTADUAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "125"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > JUSTIÇA ESTADUAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "125"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > JUSTIÇA ESTADUAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "125"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > JUSTIÇA ESTADUAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
       "110"
     ]
   },
@@ -29148,31 +28724,15 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
     "artigos": [
-      "125"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > JUSTIÇA ESTADUAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
       "126"
     ]
   },
   {
     "termo": "INSTRUÇÃO CRIMINAL > JUSTIÇA FEDERAL",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "27"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > JUSTIÇA FEDERAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
     "artigos": [
-      "109"
+      "27"
     ]
   },
   {
@@ -29204,47 +28764,7 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
     "artigos": [
-      "27"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > JUSTIÇA FEDERAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "106"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > JUSTIÇA FEDERAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
       "92"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > JUSTIÇA FEDERAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "106"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > JUSTIÇA FEDERAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "92"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
     ]
   },
   {
@@ -29376,14 +28896,6 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > LEGÍTIMA DEFESA",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "23"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > LEGÍTIMA DEFESA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
       "310"
@@ -29486,29 +28998,7 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "7"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "7"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "Lei 5.478/1968",
-    "artigos": []
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "Lei 7.210/1984",
     "artigos": []
   },
   {
@@ -29697,7 +29187,7 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "LEP",
+    "lei": "STF",
     "artigos": [
       "Súm. 700",
       "Súm. 715"
@@ -29732,7 +29222,7 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "LEP",
+    "lei": "STJ",
     "artigos": [
       "Súm. 617"
     ]
@@ -29780,6 +29270,18 @@
       "36",
       "37"
     ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "CPP",
+    "artigos": []
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "CP",
+    "artigos": []
   },
   {
     "termo": "INSTRUÇÃO CRIMINAL",
@@ -29832,33 +29334,9 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CP",
     "artigos": [
       "1"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "2"
     ]
   },
   {
@@ -29880,14 +29358,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "Dec. 6.488/2008",
     "artigos": []
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "5"
-    ]
   },
   {
     "termo": "INSTRUÇÃO CRIMINAL > LEILÃO",
@@ -29980,22 +29450,6 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > LESÕES CORPORAIS",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "129"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > LESÕES CORPORAIS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "129"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > LESÕES CORPORAIS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CTB",
     "artigos": [
       "303"
@@ -30026,59 +29480,11 @@
     ]
   },
   {
-    "termo": "INSTRUÇÃO CRIMINAL > LESÕES CORPORAIS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "129"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > LESÕES CORPORAIS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "129"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > LESÕES CORPORAIS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "129"
-    ]
-  },
-  {
     "termo": "INSTRUÇÃO CRIMINAL > LETRA (falso reconhecimento",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CP",
     "artigos": [
       "350"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > LIBERDADE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > LIBERDADE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > LIBERDADE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
     ]
   },
   {
@@ -30102,22 +29508,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
     "artigos": [
-      "5"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > LIBERDADE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > LIBERDADE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
       "139"
     ]
   },
@@ -30127,38 +29517,6 @@
     "lei": "CF",
     "artigos": [
       "1"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > LIBERDADE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > LIBERDADE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > LIBERDADE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > LIBERDADE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
     ]
   },
   {
@@ -30323,23 +29681,7 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
-      "327"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > LIBERDADE PROVISÓRIA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
       "325"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > LIBERDADE PROVISÓRIA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "350"
     ]
   },
   {
@@ -30358,14 +29700,6 @@
       "345",
       "346",
       "347"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > LIBERDADE PROVISÓRIA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "348"
     ]
   },
   {
@@ -30397,23 +29731,7 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
-      "328"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > LIBERDADE PROVISÓRIA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
       "334"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > LIBERDADE PROVISÓRIA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "335"
     ]
   },
   {
@@ -30430,30 +29748,6 @@
     "lei": "CPP",
     "artigos": [
       "333"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > LIBERDADE PROVISÓRIA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > LIBERDADE PROVISÓRIA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > LIBERDADE PROVISÓRIA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
     ]
   },
   {
@@ -30621,14 +29915,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CP",
     "artigos": [
-      "89"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > LIVRAMENTO CONDICIONAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
       "86"
     ]
   },
@@ -30678,14 +29964,6 @@
     "lei": "CPP",
     "artigos": [
       "329"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
     ]
   },
   {
@@ -30861,14 +30139,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
-      "285"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MANDADO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
       "13"
     ]
   },
@@ -30878,14 +30148,6 @@
     "lei": "CPP",
     "artigos": [
       "284"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MANDADO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "286"
     ]
   },
   {
@@ -30950,78 +30212,6 @@
     "lei": "CP",
     "artigos": [
       "47"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "18"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MANDATO JUDICIAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "15"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MANDATO JUDICIAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "15"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MANDATO JUDICIAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "10"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MANDATO JUDICIAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "3"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MANDATO JUDICIAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "12"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MANDATO JUDICIAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "16"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MANDATO JUDICIAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "16"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MANDATO JUDICIAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "26"
     ]
   },
   {
@@ -31127,54 +30317,6 @@
     ]
   },
   {
-    "termo": "INSTRUÇÃO CRIMINAL > MEDIAÇÃO, CONCILIAÇÃO E ARBITRAGEM",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "31"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MEDIAÇÃO, CONCILIAÇÃO E ARBITRAGEM",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "2"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MEDIAÇÃO, CONCILIAÇÃO E ARBITRAGEM",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "48"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MEDIAÇÃO, CONCILIAÇÃO E ARBITRAGEM",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "51"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MEDIAÇÃO, CONCILIAÇÃO E ARBITRAGEM",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "36"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MEDIAÇÃO, CONCILIAÇÃO E ARBITRAGEM",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "48"
-    ]
-  },
-  {
     "termo": "INSTRUÇÃO CRIMINAL > MEDICAMENTO",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CP",
@@ -31218,22 +30360,8 @@
     "termo": "INSTRUÇÃO CRIMINAL > MEDIDA SOCIOEDUCATIVA",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "Lei 12.594/2012",
-    "artigos": []
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MEDIDA SOCIOEDUCATIVA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
     "artigos": [
       "112"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MEDIDAS ADMINISTRATIVAS (CTB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CTB",
-    "artigos": [
-      "269"
     ]
   },
   {
@@ -31281,14 +30409,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CTB",
     "artigos": [
-      "270"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MEDIDAS ADMINISTRATIVAS (CTB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CTB",
-    "artigos": [
       "275"
     ]
   },
@@ -31313,22 +30433,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
-      "282"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MEDIDAS CAUTELARES",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "282"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MEDIDAS CAUTELARES",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
       "319"
     ]
   },
@@ -31338,14 +30442,6 @@
     "lei": "CPP",
     "artigos": [
       "343"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MEDIDAS CAUTELARES",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "282"
     ]
   },
   {
@@ -31375,85 +30471,9 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > MEIO AMBIENTE",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "Lei 9.605/1998",
-    "artigos": []
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MEIO AMBIENTE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "24"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MEIO AMBIENTE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "225"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MEIO AMBIENTE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "225"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MEIO AMBIENTE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "225"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MEIO AMBIENTE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "225"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MEIO AMBIENTE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
     "artigos": [
       "23"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MEIO AMBIENTE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "23"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MEIO AMBIENTE (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "225"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MEIO AMBIENTE (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "Lei 9.605/98",
-    "artigos": []
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MEIO AMBIENTE (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "24"
     ]
   },
   {
@@ -31486,86 +30506,6 @@
     "lei": "CF",
     "artigos": [
       "23"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MEIO AMBIENTE (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "225"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MEIO AMBIENTE (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "225"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MEIO AMBIENTE (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "24"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MEIO AMBIENTE (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "225"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MEIO AMBIENTE (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "225"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MEIO AMBIENTE (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "225"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MEIO AMBIENTE (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "24"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MEIO AMBIENTE (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "225"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MEIO AMBIENTE (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "225"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MEIO AMBIENTE (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "225"
     ]
   },
   {
@@ -31679,12 +30619,6 @@
     "artigos": [
       "245"
     ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MENORES",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "Lei 8.069/1990",
-    "artigos": []
   },
   {
     "termo": "INSTRUÇÃO CRIMINAL > MENORES",
@@ -31934,14 +30868,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
     "artigos": [
-      "142"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MILITARES",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
       "14"
     ]
   },
@@ -31974,31 +30900,7 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
     "artigos": [
-      "14"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MILITARES",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
       "42"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MILITARES",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "42"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MILITARES",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "142"
     ]
   },
   {
@@ -32007,38 +30909,6 @@
     "lei": "CF",
     "artigos": [
       "61"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MILITARES",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "142"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MILITARES",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "142"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MILITARES",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "42"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MILITARES",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "142"
     ]
   },
   {
@@ -32086,31 +30956,7 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
     "artigos": [
-      "142"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MILITARES (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
       "42"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MILITARES (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "142"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MILITARES (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "142"
     ]
   },
   {
@@ -32127,30 +30973,6 @@
     "lei": "CF",
     "artigos": [
       "40"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MILITARES (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "39"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MILITARES (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "142"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MILITARES (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "142"
     ]
   },
   {
@@ -32266,22 +31088,6 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "129"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "129"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
       "384"
@@ -32309,22 +31115,6 @@
     "lei": "CPP",
     "artigos": [
       "268"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "129"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "127"
     ]
   },
   {
@@ -32370,22 +31160,6 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "94"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "127"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
       "133"
@@ -32402,7 +31176,7 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CDC",
     "artigos": [
       "51"
     ]
@@ -32410,7 +31184,7 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CDC",
     "artigos": [
       "80"
     ]
@@ -32418,7 +31192,7 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CDC",
     "artigos": [
       "92"
     ]
@@ -32426,7 +31200,7 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CDC",
     "artigos": [
       "82"
     ]
@@ -32434,7 +31208,7 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CDC",
     "artigos": [
       "106"
     ]
@@ -32446,20 +31220,6 @@
     "artigos": [
       "78"
     ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "100"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "LC 75/1993",
-    "artigos": []
   },
   {
     "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
@@ -32512,25 +31272,9 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "129"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
       "39"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "129"
     ]
   },
   {
@@ -32552,14 +31296,6 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "257"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
     "artigos": [
       "95"
@@ -32576,41 +31312,9 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "128"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
       "348"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "127"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "127"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "129"
     ]
   },
   {
@@ -32640,14 +31344,6 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "129"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
       "27"
@@ -32656,25 +31352,9 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "129"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
       "5"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "129"
     ]
   },
   {
@@ -32714,22 +31394,8 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
     "artigos": [
-      "129"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
       "29"
     ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "Lei 8.625/1993",
-    "artigos": []
   },
   {
     "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
@@ -32745,14 +31411,6 @@
     "lei": "CF",
     "artigos": [
       "130"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "94"
     ]
   },
   {
@@ -32776,45 +31434,7 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
     "artigos": [
-      "129"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
       "21"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "128"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "130-A"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "129"
     ]
   },
   {
@@ -32831,14 +31451,6 @@
     "lei": "CPP",
     "artigos": [
       "593"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "39"
     ]
   },
   {
@@ -32890,14 +31502,6 @@
     ]
   },
   {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO DO TRABALHO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "128"
-    ]
-  },
-  {
     "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO DOS ESTADOS",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
@@ -32911,22 +31515,6 @@
     "lei": "CF",
     "artigos": [
       "81"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO DOS ESTADOS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "128"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO DOS ESTADOS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "128"
     ]
   },
   {
@@ -32955,14 +31543,6 @@
   },
   {
     "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO DOS TERRITÓRIOS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "128"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO PÚBLICO FEDERAL",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
     "artigos": [
@@ -33078,35 +31658,7 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
-      "295"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO(S)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "STF",
-    "artigos": []
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO(S)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
       "6"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO(S)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "STJ",
-    "artigos": []
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTÉRIO(S)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "221"
     ]
   },
   {
@@ -33170,55 +31722,7 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
     "artigos": [
-      "87"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTRO DE ESTADO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
       "84"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTRO DE ESTADO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "87"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTRO DE ESTADO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "87"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTRO DE ESTADO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "105"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTRO DE ESTADO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "105"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTRO DE ESTADO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "105"
     ]
   },
   {
@@ -33243,14 +31747,6 @@
     "lei": "CF",
     "artigos": [
       "50"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MINISTRO DE ESTADO (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "87"
     ]
   },
   {
@@ -33310,14 +31806,6 @@
     ]
   },
   {
-    "termo": "INSTRUÇÃO CRIMINAL > MOEDA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "48"
-    ]
-  },
-  {
     "termo": "INSTRUÇÃO CRIMINAL > MOEDA FALSA",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CP",
@@ -33349,22 +31837,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CP",
     "artigos": [
-      "292"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MOEDA FALSA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "289"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MOEDA FALSA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
       "289"
     ]
   },
@@ -33377,26 +31849,12 @@
     ]
   },
   {
-    "termo": "INSTRUÇÃO CRIMINAL > MOEDA FALSA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "289"
-    ]
-  },
-  {
     "termo": "INSTRUÇÃO CRIMINAL > MONITORAÇÃO ELETRÔNICA",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
       "319"
     ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MONITORAÇÃO ELETRÔNICA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "Dec. 7.627/2011",
-    "artigos": []
   },
   {
     "termo": "INSTRUÇÃO CRIMINAL",
@@ -33412,22 +31870,6 @@
     "lei": "CF",
     "artigos": [
       "23"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "23"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
     ]
   },
   {
@@ -33505,14 +31947,6 @@
     ]
   },
   {
-    "termo": "INSTRUÇÃO CRIMINAL > MORTE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "162"
-    ]
-  },
-  {
     "termo": "INSTRUÇÃO CRIMINAL > MOTIM DE PRESOS (pena",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CP",
@@ -33566,14 +32000,6 @@
     "lei": "CTB",
     "artigos": [
       "53"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MOTOCICLETA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CTB",
-    "artigos": [
-      "54"
     ]
   },
   {
@@ -33693,14 +32119,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CTB",
     "artigos": [
-      "258"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MULTA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CTB",
-    "artigos": [
       "260"
     ]
   },
@@ -33731,7 +32149,7 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > MULTA",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CP",
     "artigos": [
       "49"
     ]
@@ -33793,14 +32211,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CTB",
     "artigos": [
-      "258"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > MULTA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CTB",
-    "artigos": [
       "128"
     ]
   },
@@ -33841,30 +32251,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
     "artigos": [
-      "12"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > NACIONALIDADE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "12"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > NACIONALIDADE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "12"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > NACIONALIDADE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
       "109"
     ]
   },
@@ -33885,54 +32271,6 @@
     ]
   },
   {
-    "termo": "INSTRUÇÃO CRIMINAL > NACIONALIDADE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "12"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > NACIONALIDADE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "109"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > NACIONALIDADE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "12"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > NACIONALIDADE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "12"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > NACIONALIDADE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "12"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > NEXO CAUSAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "13"
-    ]
-  },
-  {
     "termo": "INSTRUÇÃO CRIMINAL > NEXO CAUSAL",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CP",
@@ -33943,7 +32281,7 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CDC",
     "artigos": [
       "63"
     ]
@@ -33987,30 +32325,6 @@
     ]
   },
   {
-    "termo": "INSTRUÇÃO CRIMINAL > NOTÁRIOS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "236"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > NOTÁRIOS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "236"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > NOTÁRIOS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "236"
-    ]
-  },
-  {
     "termo": "INSTRUÇÃO CRIMINAL > NOTIFICAÇÃO",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
@@ -34040,22 +32354,6 @@
     "lei": "CTB",
     "artigos": [
       "282"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > NOTIFICAÇÃO (OAB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "59"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > NOTIFICAÇÃO (OAB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "65"
     ]
   },
   {
@@ -34187,22 +32485,6 @@
     ]
   },
   {
-    "termo": "INSTRUÇÃO CRIMINAL > OAB",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "29"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > OAB",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "16"
-    ]
-  },
-  {
     "termo": "INSTRUÇÃO CRIMINAL > OBEDIÊNCIA HIERÁRQUICA",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
@@ -34264,14 +32546,6 @@
     "lei": "CPP",
     "artigos": [
       "123"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "165"
     ]
   },
   {
@@ -34405,46 +32679,6 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > OFENDIDO (continuação)",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "201"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > OFENDIDO (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "100"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > OFENDIDO (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "201"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > OFENDIDO (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "201"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > OFENDIDO (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "201"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > OFENDIDO (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CP",
     "artigos": [
       "100"
@@ -34484,22 +32718,6 @@
   },
   {
     "termo": "INSTRUÇÃO CRIMINAL > OFICIAIS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "236"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > OFICIAIS DE REGISTRO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "236"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > OFICIAIS DE REGISTRO",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
     "artigos": [
@@ -34715,18 +32933,6 @@
     ]
   },
   {
-    "termo": "INSTRUÇÃO CRIMINAL > ORDEM DOS ADVOGADOS DO BRASIL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "Lei 8.906/1994",
-    "artigos": []
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > ORDEM ECONÔMICA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "Lei 8.176/1991",
-    "artigos": []
-  },
-  {
     "termo": "INSTRUÇÃO CRIMINAL > ORDEM ECONÔMICA",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
@@ -34740,46 +32946,6 @@
     "lei": "CF",
     "artigos": [
       "179"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > ORDEM ECONÔMICA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "170"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > ORDEM ECONÔMICA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "170"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > ORDEM ECONÔMICA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "179"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > ORDEM ECONÔMICA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "170"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > ORDEM ECONÔMICA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "170"
     ]
   },
   {
@@ -34788,14 +32954,6 @@
     "lei": "CF",
     "artigos": [
       "173"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
     ]
   },
   {
@@ -34853,12 +33011,6 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > ORDEM SOCIAL",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "Lei 9.615/1998",
-    "artigos": []
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > ORDEM SOCIAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
     "artigos": [
       "205",
@@ -34907,14 +33059,6 @@
     "lei": "CF",
     "artigos": [
       "225"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > ORDEM SOCIAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "193"
     ]
   },
   {
@@ -35058,14 +33202,6 @@
     ]
   },
   {
-    "termo": "INSTRUÇÃO CRIMINAL > ORGANIZAÇÃO JUDICIÁRIA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "74"
-    ]
-  },
-  {
     "termo": "INSTRUÇÃO CRIMINAL > ORGANIZAÇÕES CRIMINOSAS",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "Lei 12.850/2013",
@@ -35076,62 +33212,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "Lei 13.260/2016",
     "artigos": []
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > ÓRGÃOS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "4"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > ÓRGÃOS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "29"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > ÓRGÃOS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "11"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > ÓRGÃOS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "81"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > ÓRGÃOS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "75"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > ÓRGÃOS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "44"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > ÓRGÃOS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "71"
-    ]
   },
   {
     "termo": "INSTRUÇÃO CRIMINAL > ÓRGÃOS PÚBLICOS",
@@ -35281,14 +33361,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
     "artigos": [
-      "5"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PATRIMÔNIO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
       "23"
     ]
   },
@@ -35298,14 +33370,6 @@
     "lei": "CF",
     "artigos": [
       "24"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PATRIMÔNIO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "23"
     ]
   },
   {
@@ -35365,14 +33429,6 @@
     ]
   },
   {
-    "termo": "INSTRUÇÃO CRIMINAL > PATROCÍNIO INFIEL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "355"
-    ]
-  },
-  {
     "termo": "INSTRUÇÃO CRIMINAL > PAZ",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
@@ -35402,14 +33458,6 @@
     "lei": "CF",
     "artigos": [
       "21"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PECULATO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "312"
     ]
   },
   {
@@ -35476,14 +33524,6 @@
     "lei": "CTB",
     "artigos": [
       "254"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PEDESTRE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CTB",
-    "artigos": [
-      "68"
     ]
   },
   {
@@ -35693,22 +33733,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CP",
     "artigos": [
-      "33"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PENA(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "53"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PENA(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
       "121"
     ]
   },
@@ -35755,14 +33779,6 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > PENA(S) (continuação)",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PENA(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CP",
     "artigos": [
       "32"
@@ -35777,14 +33793,6 @@
       "Súm. 56",
       "Súm. 693",
       "Súm. 715"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PENA(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
     ]
   },
   {
@@ -35809,14 +33817,6 @@
     "lei": "CP",
     "artigos": [
       "68"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PENA(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
     ]
   },
   {
@@ -35960,23 +33960,7 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPM",
     "artigos": [
-      "55"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PENA(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPM",
-    "artigos": [
       "46"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PENA(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPM",
-    "artigos": [
-      "59"
     ]
   },
   {
@@ -36013,14 +33997,6 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > PENA(S) (continuação)",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PENA(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
       "686",
@@ -36035,31 +34011,7 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CP",
     "artigos": [
-      "43"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PENA(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
       "46"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PENA(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "43"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PENA(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "32"
     ]
   },
   {
@@ -36076,14 +34028,6 @@
     "lei": "STF",
     "artigos": [
       "Súm. 695"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PENA(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "33"
     ]
   },
   {
@@ -36115,31 +34059,7 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CP",
     "artigos": [
-      "53"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PENA(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
       "109"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PENA(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "33"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PENA(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "44"
     ]
   },
   {
@@ -36179,22 +34099,6 @@
       "93",
       "94",
       "95"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PENA(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PENA(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "121"
     ]
   },
   {
@@ -36265,14 +34169,6 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > PENA(S) (continuação)",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "129"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PENA(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "STJ",
     "artigos": [
       "Súm. 493",
@@ -36285,35 +34181,6 @@
     "lei": "CP",
     "artigos": [
       "122"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PENA(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "77",
-      "78",
-      "79",
-      "80",
-      "81",
-      "82"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PENA(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PENA(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
     ]
   },
   {
@@ -36385,14 +34252,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CP",
     "artigos": [
-      "49"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PENA DE MULTA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
       "58"
     ]
   },
@@ -36426,14 +34285,6 @@
     "lei": "CP",
     "artigos": [
       "52"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PENA DE MULTA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "49"
     ]
   },
   {
@@ -36498,14 +34349,6 @@
     "lei": "CP",
     "artigos": [
       "54"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PENA RESTRITIVA DE DIREITOS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "44"
     ]
   },
   {
@@ -36637,14 +34480,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CTB",
     "artigos": [
-      "256"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PENALIDADES (CTB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CTB",
-    "artigos": [
       "257"
     ]
   },
@@ -36661,55 +34496,7 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CTB",
     "artigos": [
-      "257"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PENALIDADES (CTB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CTB",
-    "artigos": [
-      "257"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PENALIDADES (CTB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CTB",
-    "artigos": [
-      "257"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PENALIDADES (CTB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CTB",
-    "artigos": [
-      "257"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PENALIDADES (CTB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CTB",
-    "artigos": [
-      "257"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PENALIDADES (CTB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CTB",
-    "artigos": [
       "261"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PENALIDADES (CTB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CTB",
-    "artigos": [
-      "256"
     ]
   },
   {
@@ -36782,14 +34569,6 @@
     "lei": "CPP",
     "artigos": [
       "53"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PERDÃO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "58"
     ]
   },
   {
@@ -36933,20 +34712,6 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > PERÍCIA(S)",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "Lei 12.030/2009",
-    "artigos": []
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PERÍCIA(S)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "159"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PERÍCIA(S)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
       "176"
@@ -36999,23 +34764,7 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CP",
     "artigos": [
-      "133"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PERICULOSIDADE DA VIDA E DA SAÚDE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
       "134"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PERICULOSIDADE DA VIDA E DA SAÚDE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "133"
     ]
   },
   {
@@ -37024,14 +34773,6 @@
     "lei": "CP",
     "artigos": [
       "136"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PERICULOSIDADE DA VIDA E DA SAÚDE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "134"
     ]
   },
   {
@@ -37085,7 +34826,7 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > PERICULOSIDADE",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CDC",
     "artigos": [
       "66"
     ]
@@ -37093,7 +34834,7 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > PERICULOSIDADE",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CDC",
     "artigos": [
       "65"
     ]
@@ -37237,14 +34978,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
-      "159"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PERITOS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
       "279"
     ]
   },
@@ -37262,14 +34995,6 @@
     "lei": "STF",
     "artigos": [
       "Súm. 361"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PERITOS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "280"
     ]
   },
   {
@@ -37355,14 +35080,6 @@
     ]
   },
   {
-    "termo": "INSTRUÇÃO CRIMINAL > PETIÇÃO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "654"
-    ]
-  },
-  {
     "termo": "INSTRUÇÃO CRIMINAL > PETRECHOS DE FALSIFICAÇÃO",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CP",
@@ -37415,23 +35132,7 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CTB",
     "artigos": [
-      "115"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PLACAS DE IDENTIFICAÇÃO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CTB",
-    "artigos": [
       "116"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PLACAS DE IDENTIFICAÇÃO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CTB",
-    "artigos": [
-      "115"
     ]
   },
   {
@@ -37463,23 +35164,7 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
-      "32"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > POBREZA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
       "806"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > POBREZA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "32"
     ]
   },
   {
@@ -37536,14 +35221,6 @@
     "lei": "CF",
     "artigos": [
       "96"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PODER JUDICIÁRIO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "99"
     ]
   },
   {
@@ -37655,14 +35332,6 @@
     ]
   },
   {
-    "termo": "INSTRUÇÃO CRIMINAL > POLÍCIA CIVIL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "144"
-    ]
-  },
-  {
     "termo": "INSTRUÇÃO CRIMINAL > POLÍCIA DE FRONTEIRA (exercício da função pela polícia federal",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
@@ -37743,14 +35412,6 @@
     ]
   },
   {
-    "termo": "INSTRUÇÃO CRIMINAL > POLÍCIA MILITAR",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "144"
-    ]
-  },
-  {
     "termo": "INSTRUÇÃO CRIMINAL > POLÍCIA RODOVIÁRIA FEDERAL",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
@@ -37764,14 +35425,6 @@
     "lei": "CTB",
     "artigos": [
       "20"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > POLÍCIA RODOVIÁRIA FEDERAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "144"
     ]
   },
   {
@@ -37829,7 +35482,7 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > PORTE DE ARMA",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "Dec. 9.847/2019",
+    "lei": "Dec. 11.615/2023",
     "artigos": []
   },
   {
@@ -38110,23 +35763,7 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
-      "800"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRAZO(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
       "384"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRAZO(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "800"
     ]
   },
   {
@@ -38262,14 +35899,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
-      "798"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRAZO(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
       "564"
     ]
   },
@@ -38326,14 +35955,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
-      "800"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRAZO(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
       "396"
     ]
   },
@@ -38374,14 +35995,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
-      "60"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRAZO(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
       "219"
     ]
   },
@@ -38390,63 +36003,7 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
-      "798"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRAZO(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "384"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRAZO(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
       "131"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRAZO(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "798"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRAZO(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "593"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRAZO(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "588"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRAZO(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "592"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRAZO(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "586"
     ]
   },
   {
@@ -38479,14 +36036,6 @@
     "lei": "CPP",
     "artigos": [
       "749"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRAZO(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "544"
     ]
   },
   {
@@ -38566,14 +36115,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
-      "799"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRAZO(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
       "105"
     ]
   },
@@ -38590,63 +36131,7 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
-      "798"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRAZO(S) (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
       "610"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRAZO (OAB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "64"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRAZO (OAB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "60"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRAZO (OAB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "59"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRAZO (OAB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "59"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRAZO (OAB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "60"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRAZO (OAB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "60"
     ]
   },
   {
@@ -38706,12 +36191,6 @@
     ]
   },
   {
-    "termo": "INSTRUÇÃO CRIMINAL > PRECONCEITO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "Lei 7.716/1989",
-    "artigos": []
-  },
-  {
     "termo": "INSTRUÇÃO CRIMINAL > PREFEITO",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
@@ -38725,54 +36204,6 @@
     "lei": "STF",
     "artigos": [
       "Súm. 702"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PREFEITO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "29"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PREFEITO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "29"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PREFEITO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "14"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PREFEITO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "14"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PREFEITO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "29"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PREFEITO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "29"
     ]
   },
   {
@@ -38895,14 +36326,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CP",
     "artigos": [
-      "117"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRESCRIÇÃO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
       "118"
     ]
   },
@@ -38920,14 +36343,6 @@
     "lei": "CP",
     "artigos": [
       "115"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRESCRIÇÃO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "113"
     ]
   },
   {
@@ -38973,33 +36388,9 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > PRESIDENTE DA REPÚBLICA",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "84"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRESIDENTE DA REPÚBLICA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CP",
     "artigos": [
       "141"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRESIDENTE DA REPÚBLICA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "84"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRESIDENTE DA REPÚBLICA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "84"
     ]
   },
   {
@@ -39016,22 +36407,6 @@
     "lei": "CF",
     "artigos": [
       "137"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRESIDENTE DA REPÚBLICA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "84"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRESIDENTE DA REPÚBLICA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "84"
     ]
   },
   {
@@ -39079,14 +36454,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
     "artigos": [
-      "102"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRESIDENTE DA REPÚBLICA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
       "62"
     ]
   },
@@ -39096,14 +36463,6 @@
     "lei": "CPP",
     "artigos": [
       "221"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRESIDENTE DA REPÚBLICA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "86"
     ]
   },
   {
@@ -39188,14 +36547,6 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > PRESOS",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "40"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRESOS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
       "286"
@@ -39212,14 +36563,6 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > PRESOS",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "360"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRESOS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CP",
     "artigos": [
       "41"
@@ -39231,14 +36574,6 @@
     "lei": "CP",
     "artigos": [
       "39"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRESTAÇÃO DE CONTAS (conclusão da causa",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "12"
     ]
   },
   {
@@ -39388,7 +36723,7 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > PRINCÍPIOS GERAIS DE DIREITO",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "STJ",
     "artigos": [
       "Súm. 17"
     ]
@@ -39406,31 +36741,7 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
     "artigos": [
-      "5"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRINCÍPIOS GERAIS DE DIREITO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
       "1"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRINCÍPIOS GERAIS DE DIREITO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "37"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRINCÍPIOS GERAIS DE DIREITO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
     ]
   },
   {
@@ -39449,54 +36760,6 @@
       "Súm. 588",
       "Súm. 589",
       "Súm. 599"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRINCÍPIOS GERAIS DE DIREITO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRINCÍPIOS GERAIS DE DIREITO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "37"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRINCÍPIOS GERAIS DE DIREITO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRINCÍPIOS GERAIS DE DIREITO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "37"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRINCÍPIOS GERAIS DE DIREITO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRINCÍPIOS GERAIS DE DIREITO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "1"
     ]
   },
   {
@@ -39534,12 +36797,6 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > PRISÃO",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "STF",
-    "artigos": []
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRISÃO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "STJ",
     "artigos": [
       "Súm. 309",
@@ -39566,14 +36823,6 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > PRISÃO",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRISÃO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
       "289-A"
@@ -39592,23 +36841,7 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
-      "289-A"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRISÃO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
       "283"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRISÃO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "310"
     ]
   },
   {
@@ -39640,31 +36873,7 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
-      "310"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRISÃO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRISÃO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
       "287"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRISÃO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "289-A"
     ]
   },
   {
@@ -39680,14 +36889,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
-      "289-A"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRISÃO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
       "285"
     ]
   },
@@ -39696,23 +36897,7 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
-      "324"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRISÃO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
       "289"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRISÃO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
     ]
   },
   {
@@ -39721,14 +36906,6 @@
     "lei": "CPP",
     "artigos": [
       "291"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRISÃO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "289"
     ]
   },
   {
@@ -39753,14 +36930,6 @@
     "lei": "CPP",
     "artigos": [
       "288"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRISÃO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "310"
     ]
   },
   {
@@ -39806,22 +36975,10 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > PRISÃO ESPECIAL",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "Lei 5.256/1960",
-    "artigos": []
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRISÃO ESPECIAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "STF",
     "artigos": [
       "Súm. 717"
     ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PRISÃO ESPECIAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "LC 75/1993",
-    "artigos": []
   },
   {
     "termo": "INSTRUÇÃO CRIMINAL > PRISÃO PREVENTIVA",
@@ -39981,14 +37138,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
     "artigos": [
-      "93"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROCESSO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
       "16"
     ]
   },
@@ -40011,12 +37160,6 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > PROCESSO (continuação)",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "Lei 11.419/2006",
-    "artigos": []
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROCESSO (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
     "artigos": [
       "59",
@@ -40033,153 +37176,11 @@
     ]
   },
   {
-    "termo": "INSTRUÇÃO CRIMINAL > PROCESSO (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "Lei 8.038/1990",
-    "artigos": []
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROCESSO (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROCESSO DISCIPLINAR (OAB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "59"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROCESSO DISCIPLINAR (OAB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "66"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROCESSO DISCIPLINAR (OAB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "64"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROCESSO DISCIPLINAR (OAB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "59"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROCESSO DISCIPLINAR (OAB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "59"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROCESSO DISCIPLINAR (OAB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "59"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROCESSO DISCIPLINAR (OAB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "51"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROCESSO DISCIPLINAR (OAB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "55"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROCESSO DISCIPLINAR (OAB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "58"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROCESSO DISCIPLINAR (OAB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "59"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROCESSO DISCIPLINAR (OAB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "59"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROCESSO DISCIPLINAR (OAB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "67"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROCESSO DISCIPLINAR (OAB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "60"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROCESSO DISCIPLINAR (OAB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "63"
-    ]
-  },
-  {
     "termo": "INSTRUÇÃO CRIMINAL > PROCURAÇÃO",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
       "44"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROCURAÇÃO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "14"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROCURAÇÃO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "26"
     ]
   },
   {
@@ -40243,14 +37244,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
     "artigos": [
-      "84"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROCURADOR-GERAL DA REPÚBLICA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
       "128"
     ]
   },
@@ -40268,46 +37261,6 @@
     "lei": "CF",
     "artigos": [
       "102"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROCURADOR-GERAL DA REPÚBLICA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "102"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROCURADOR-GERAL DA REPÚBLICA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "103"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROCURADOR-GERAL DA REPÚBLICA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "102"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROCURADOR-GERAL DA REPÚBLICA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "84"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROCURADOR-GERAL DA REPÚBLICA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "789"
     ]
   },
   {
@@ -40348,14 +37301,6 @@
     "lei": "CPP",
     "artigos": [
       "28"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROCURADOR-GERAL DO DISTRITO FEDERAL E DOS ESTADOS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "132"
     ]
   },
   {
@@ -40434,22 +37379,6 @@
     "lei": "LEP",
     "artigos": [
       "81-B"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROGRESSÃO DE REGIME",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "LEP",
-    "artigos": [
-      "112"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROGRESSÃO DE REGIME",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "LEP",
-    "artigos": [
-      "112"
     ]
   },
   {
@@ -40617,31 +37546,7 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
     "artigos": [
-      "5"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROPRIEDADE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROPRIEDADE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
       "156"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROPRIEDADE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "170"
     ]
   },
   {
@@ -40713,38 +37618,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
     "artigos": [
-      "184"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROPRIEDADE RURAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "184"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROPRIEDADE RURAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "184"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROPRIEDADE RURAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "185"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROPRIEDADE RURAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
       "5"
     ]
   },
@@ -40762,62 +37635,6 @@
     "lei": "CF",
     "artigos": [
       "182"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROPRIEDADE URBANA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "183"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROPRIEDADE URBANA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "182"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROPRIEDADE URBANA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "182"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROPRIEDADE URBANA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "182"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROPRIEDADE URBANA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "182"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROPRIEDADE URBANA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "182"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROPRIEDADE URBANA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "183"
     ]
   },
   {
@@ -40863,7 +37680,7 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CDC",
     "artigos": [
       "8"
     ]
@@ -40912,22 +37729,6 @@
     "lei": "CPP",
     "artigos": [
       "156"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROVAS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "157"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PROVAS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "157"
     ]
   },
   {
@@ -41041,22 +37842,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
-      "149"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PSICOPATA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "149"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PSICOPATA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
       "153"
     ]
   },
@@ -41066,14 +37851,6 @@
     "lei": "CPP",
     "artigos": [
       "150"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PSICOPATA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "152"
     ]
   },
   {
@@ -41098,22 +37875,6 @@
     "lei": "CPP",
     "artigos": [
       "389"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "5"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > PUBLICIDADE NO TRÂNSITO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CTB",
-    "artigos": [
-      "81"
     ]
   },
   {
@@ -41408,7 +38169,7 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > QUEIXA",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
+    "lei": "CP",
     "artigos": [
       "5"
     ]
@@ -41540,23 +38301,7 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
-      "93"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > QUESTÕES PREJUDICIAIS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
       "65"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > QUESTÕES PREJUDICIAIS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "93"
     ]
   },
   {
@@ -41574,12 +38319,6 @@
     "artigos": [
       "5"
     ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RACISMO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "Lei 7.716/1989",
-    "artigos": []
   },
   {
     "termo": "INSTRUÇÃO CRIMINAL > RAZÃO(ÕES)",
@@ -41663,14 +38402,6 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > REABILITAÇÃO (continuação)",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "93"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > REABILITAÇÃO (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
       "746"
@@ -41682,22 +38413,6 @@
     "lei": "CPP",
     "artigos": [
       "749"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > REABILITAÇÃO (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "94"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > REABILITAÇÃO (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "743"
     ]
   },
   {
@@ -41722,38 +38437,6 @@
     "lei": "CP",
     "artigos": [
       "95"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > REABILITAÇÃO (continuação)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "93"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > REABILITAÇÃO (OAB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "69"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > REABILITAÇÃO (OAB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "69"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > REABILITAÇÃO (OAB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "69"
     ]
   },
   {
@@ -41885,22 +38568,6 @@
     ]
   },
   {
-    "termo": "INSTRUÇÃO CRIMINAL > RECONHECIMENTO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "226"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RECONHECIMENTO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "226"
-    ]
-  },
-  {
     "termo": "INSTRUÇÃO CRIMINAL > RECURSO(S)",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
@@ -41977,22 +38644,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
-      "574"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RECURSO(S)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "574"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RECURSO(S)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
       "578"
     ]
   },
@@ -42025,23 +38676,7 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
-      "578"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RECURSO(S)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
       "577"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RECURSO(S)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "578"
     ]
   },
   {
@@ -42106,14 +38741,6 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > RECURSO EM SENTIDO ESTRITO",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "581"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RECURSO EM SENTIDO ESTRITO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "STF",
     "artigos": [
       "Súm. 707"
@@ -42152,22 +38779,6 @@
     ]
   },
   {
-    "termo": "INSTRUÇÃO CRIMINAL > RECURSO EM SENTIDO ESTRITO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "583"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RECURSO EM SENTIDO ESTRITO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "581"
-    ]
-  },
-  {
     "termo": "INSTRUÇÃO CRIMINAL > RECURSO ESPECIAL",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
@@ -42191,7 +38802,7 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > RECURSO ESPECIAL",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "STJ",
     "artigos": [
       "1"
     ]
@@ -42227,24 +38838,10 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > RECURSO EXTRAORDINÁRIO",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CPP",
     "artigos": [
       "1"
     ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "67"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RECURSO ORDINÁRIO CONSTITUCIONAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "Lei 8.038/1990",
-    "artigos": []
   },
   {
     "termo": "INSTRUÇÃO CRIMINAL > RECURSO ORDINÁRIO CONSTITUCIONAL",
@@ -42601,179 +39198,6 @@
     ]
   },
   {
-    "termo": "INSTRUÇÃO CRIMINAL > REGULAMENTO GERAL DO ESTATUTO DA ADVOCACIA E DA OAB",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "8"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > REGULAMENTO GERAL DO ESTATUTO DA ADVOCACIA E DA OAB",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "11"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > REGULAMENTO GERAL DO ESTATUTO DA ADVOCACIA E DA OAB",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "1"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > REGULAMENTO GERAL DO ESTATUTO DA ADVOCACIA E DA OAB",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "121",
-      "122",
-      "123",
-      "124",
-      "125",
-      "126",
-      "127"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > REGULAMENTO GERAL DO ESTATUTO DA ADVOCACIA E DA OAB",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "44",
-      "45",
-      "46",
-      "47",
-      "48",
-      "49",
-      "50"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > REGULAMENTO GERAL DO ESTATUTO DA ADVOCACIA E DA OAB",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "78",
-      "79",
-      "80",
-      "81",
-      "82",
-      "83",
-      "84",
-      "85"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > REGULAMENTO GERAL DO ESTATUTO DA ADVOCACIA E DA OAB",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "15"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > REGULAMENTO GERAL DO ESTATUTO DA ADVOCACIA E DA OAB",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "128",
-      "129",
-      "130",
-      "131",
-      "132",
-      "133",
-      "134",
-      "135",
-      "136",
-      "137",
-      "138",
-      "139"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > REGULAMENTO GERAL DO ESTATUTO DA ADVOCACIA E DA OAB",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "27"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > REGULAMENTO GERAL DO ESTATUTO DA ADVOCACIA E DA OAB",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "32",
-      "33",
-      "34",
-      "35",
-      "36"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > REGULAMENTO GERAL DO ESTATUTO DA ADVOCACIA E DA OAB",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "20",
-      "21",
-      "22",
-      "23",
-      "24",
-      "25",
-      "26"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > REGULAMENTO GERAL DO ESTATUTO DA ADVOCACIA E DA OAB",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "44",
-      "45",
-      "46",
-      "47",
-      "48",
-      "49",
-      "50",
-      "51",
-      "52",
-      "53",
-      "54"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > REGULAMENTO GERAL DO ESTATUTO DA ADVOCACIA E DA OAB",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "37",
-      "38",
-      "39",
-      "40",
-      "41",
-      "42",
-      "43"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > REGULAMENTO GERAL DO ESTATUTO DA ADVOCACIA E DA OAB",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "115",
-      "116",
-      "117",
-      "118",
-      "119",
-      "120"
-    ]
-  },
-  {
     "termo": "INSTRUÇÃO CRIMINAL > REINCIDÊNCIA",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "STJ",
@@ -42835,14 +39259,6 @@
     "lei": "CP",
     "artigos": [
       "77"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > REINCIDÊNCIA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "37"
     ]
   },
   {
@@ -42910,34 +39326,10 @@
     ]
   },
   {
-    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÃO DE CAUSALIDADE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "13"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÃO DE CAUSALIDADE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "13"
-    ]
-  },
-  {
     "termo": "INSTRUÇÃO CRIMINAL > RELAÇÃO DE TRABALHO (proibição de revista íntima",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "Lei 13.271/2016",
     "artigos": []
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "4"
-    ]
   },
   {
     "termo": "INSTRUÇÃO CRIMINAL > RELAÇÃO JURISDICIONAL",
@@ -42958,147 +39350,11 @@
     ]
   },
   {
-    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÕES COM CLIENTE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "23"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÕES COM CLIENTE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "12"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÕES COM CLIENTE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "13"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÕES COM CLIENTE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "24"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÕES COM CLIENTE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "9"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÕES COM CLIENTE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "18"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÕES COM CLIENTE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "20"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÕES COM CLIENTE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "25"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÕES COM CLIENTE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "14"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÕES COM CLIENTE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "16"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÕES COM CLIENTE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "21"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÕES COM CLIENTE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "26"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÕES COM COLEGAS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "28"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÕES COM COLEGAS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "29"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÕES COM COLEGAS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "27"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÕES COM COLEGAS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "27"
-    ]
-  },
-  {
     "termo": "INSTRUÇÃO CRIMINAL > RELAÇÕES DOMÉSTICAS (crime cometido prevalecendo-se das; agravante da pena",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CP",
     "artigos": [
       "61"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "21"
     ]
   },
   {
@@ -43131,30 +39387,6 @@
     "lei": "CPP",
     "artigos": [
       "610"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RELATOR",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "610"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RELATOR",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "625"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RELATÓRIO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "10"
     ]
   },
   {
@@ -43217,14 +39449,6 @@
     "lei": "CP",
     "artigos": [
       "315"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RENÚNCIA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "50"
     ]
   },
   {
@@ -43366,14 +39590,6 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > REPRESENTAÇÃO",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "39"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > REPRESENTAÇÃO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CP",
     "artigos": [
       "145"
@@ -43440,63 +39656,7 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
-      "39"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > REPRESENTAÇÃO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
       "395"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > REPRESENTAÇÃO (OAB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "58"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > REPRESENTAÇÃO (OAB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "59"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > REPRESENTAÇÃO (OAB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "55"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > REPRESENTAÇÃO (OAB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "55"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > REPRESENTAÇÃO (OAB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "58"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > REPRESENTAÇÃO (OAB)",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "57"
     ]
   },
   {
@@ -43584,22 +39744,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
-      "72"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RESIDÊNCIA DO RÉU",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "72"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RESIDÊNCIA DO RÉU",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
       "328"
     ]
   },
@@ -43636,14 +39780,6 @@
     ]
   },
   {
-    "termo": "INSTRUÇÃO CRIMINAL > RESISTÊNCIA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "329"
-    ]
-  },
-  {
     "termo": "INSTRUÇÃO CRIMINAL > RESPONSABILIDADE",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CP",
@@ -43654,13 +39790,7 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > RESPONSABILIDADE",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "Lei 1.079/1950",
-    "artigos": []
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RESPONSABILIDADE",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "STF",
     "artigos": [
       "Súm. 722"
     ]
@@ -43750,22 +39880,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
-      "541"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RESTAURAÇÃO DE AUTOS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "541"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RESTAURAÇÃO DE AUTOS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
       "547"
     ]
   },
@@ -43789,14 +39903,6 @@
       "122",
       "123",
       "124"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > COISAS APREENDIDAS",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "120"
     ]
   },
   {
@@ -43869,14 +39975,6 @@
     "lei": "CP",
     "artigos": [
       "200"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RETRATAÇÃO",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "143"
     ]
   },
   {
@@ -44002,14 +40100,6 @@
   {
     "termo": "INSTRUÇÃO CRIMINAL > RÉU",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "361"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > RÉU",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "STF",
     "artigos": [
       "Súm. 351",
@@ -44078,14 +40168,6 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CPP",
     "artigos": [
-      "621"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > REVISÃO CRIMINAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
       "630"
     ]
   },
@@ -44095,30 +40177,6 @@
     "lei": "CPP",
     "artigos": [
       "623"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > REVISÃO CRIMINAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "626"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL > REVISÃO CRIMINAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CPP",
-    "artigos": [
-      "623"
-    ]
-  },
-  {
-    "termo": "INSTRUÇÃO CRIMINAL",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "68"
     ]
   },
   {
@@ -44292,7 +40350,7 @@
   {
     "termo": "SAÚDE PÚBLICA > aplicação de impostos e receita municipal",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "34"
     ]
@@ -44301,12 +40359,6 @@
     "termo": "SAÚDE PÚBLICA > aplicação de impostos e receita municipal",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
-    "artigos": []
-  },
-  {
-    "termo": "SAÚDE PÚBLICA > aplicação de impostos e receita municipal",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
     "artigos": [
       "77"
     ]
@@ -44513,14 +40565,6 @@
   },
   {
     "termo": "SEGREDO > divulgação",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "153"
-    ]
-  },
-  {
-    "termo": "SEGREDO > divulgação de informações sigilosas ou reservadas; administração pública; ação penal",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CP",
     "artigos": [
@@ -45087,14 +41131,6 @@
     "lei": "CPP",
     "artigos": [
       "373"
-    ]
-  },
-  {
-    "termo": "SENTENÇA > condenatória recorrível; interrupção da prescrição",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CP",
-    "artigos": [
-      "117"
     ]
   },
   {
@@ -45894,21 +41930,7 @@
   {
     "termo": "SIGILO > inviolabilidade de correspondência",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "5"
-    ]
-  },
-  {
-    "termo": "SIGILO > inviolabilidade de correspondência",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
-    "artigos": []
-  },
-  {
-    "termo": "SIGILO > inviolabilidade e restrições de comunicação telegráfica, telefônica, de dados e correspondência",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
     "artigos": [
       "5"
     ]
@@ -45917,7 +41939,9 @@
     "termo": "SIGILO > inviolabilidade e restrições de comunicação telegráfica, telefônica, de dados e correspondência",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
-    "artigos": []
+    "artigos": [
+      "5"
+    ]
   },
   {
     "termo": "SIGILO > restrições",
@@ -45933,14 +41957,6 @@
     "lei": "CF",
     "artigos": [
       "5"
-    ]
-  },
-  {
-    "termo": "SIGILO PROFISSIONAL > conflito de interesse",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
-    "artigos": [
-      "20"
     ]
   },
   {
@@ -46829,16 +42845,10 @@
   {
     "termo": "SUPERIOR TRIBUNAL DE JUSTIÇA > aprovação de nomeação pelo Senado Federal",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "52"
     ]
-  },
-  {
-    "termo": "SUPERIOR TRIBUNAL DE JUSTIÇA > aprovação de nomeação pelo Senado Federal",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
   },
   {
     "termo": "SUPERIOR TRIBUNAL DE JUSTIÇA > competência originária",
@@ -46987,16 +42997,10 @@
   {
     "termo": "SUPERIOR TRIBUNAL DE JUSTIÇA > habeas data",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "102"
     ]
-  },
-  {
-    "termo": "SUPERIOR TRIBUNAL DE JUSTIÇA > habeas data",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
   },
   {
     "termo": "SUPERIOR TRIBUNAL DE JUSTIÇA > indicação",
@@ -47039,14 +43043,6 @@
     ]
   },
   {
-    "termo": "SUPERIOR TRIBUNAL DE JUSTIÇA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "105"
-    ]
-  },
-  {
     "termo": "SUPERIOR TRIBUNAL DE JUSTIÇA > leis complementares e ordinárias",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "CF",
@@ -47073,16 +43069,10 @@
   {
     "termo": "SUPERIOR TRIBUNAL DE JUSTIÇA > mandado de segurança",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "102"
     ]
-  },
-  {
-    "termo": "SUPERIOR TRIBUNAL DE JUSTIÇA > mandado de segurança",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
   },
   {
     "termo": "SUPERIOR TRIBUNAL DE JUSTIÇA > Ministros do TRF",
@@ -47111,16 +43101,10 @@
   {
     "termo": "SUPERIOR TRIBUNAL DE JUSTIÇA > nomeação pelo Presidente da República",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "84"
     ]
-  },
-  {
-    "termo": "SUPERIOR TRIBUNAL DE JUSTIÇA > nomeação pelo Presidente da República",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
   },
   {
     "termo": "SUPERIOR TRIBUNAL DE JUSTIÇA > normas procedimentais para os processos penais",
@@ -47387,16 +43371,10 @@
   {
     "termo": "SUPREMO TRIBUNAL FEDERAL > aprovação dos Ministros pelo Senado Federal",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "84"
     ]
-  },
-  {
-    "termo": "SUPREMO TRIBUNAL FEDERAL > aprovação dos Ministros pelo Senado Federal",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
   },
   {
     "termo": "SUPREMO TRIBUNAL FEDERAL > arguição de descumprimento de preceito constitucional",
@@ -49025,12 +45003,6 @@
   {
     "termo": "TORTURA > crime de",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "Lei 9.455/1997",
-    "artigos": []
-  },
-  {
-    "termo": "TORTURA > crime de",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "STF",
     "artigos": [
       "Súm. 698"
@@ -49587,16 +45559,10 @@
   {
     "termo": "TRIBUNAIS > conflitos de competência",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "102"
     ]
-  },
-  {
-    "termo": "TRIBUNAIS > conflitos de competência",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
   },
   {
     "termo": "TRIBUNAIS > decisões administrativas",
@@ -49721,16 +45687,10 @@
   {
     "termo": "TRIBUNAIS SUPERIORES > conflito de competência",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "102"
     ]
-  },
-  {
-    "termo": "TRIBUNAIS SUPERIORES > conflito de competência",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
   },
   {
     "termo": "TRIBUNAL DE CONTAS DA UNIÃO > administrador público; prestação de contas",
@@ -49751,16 +45711,10 @@
   {
     "termo": "TRIBUNAL DE CONTAS DA UNIÃO > aprovação do Ministro",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "52"
     ]
-  },
-  {
-    "termo": "TRIBUNAL DE CONTAS DA UNIÃO > aprovação do Ministro",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
   },
   {
     "termo": "TRIBUNAL DE CONTAS DA UNIÃO > competências",
@@ -49853,16 +45807,10 @@
   {
     "termo": "TRIBUNAL DE CONTAS DA UNIÃO > indicação do Presidente da República",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "52"
     ]
-  },
-  {
-    "termo": "TRIBUNAL DE CONTAS DA UNIÃO > indicação do Presidente da República",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
   },
   {
     "termo": "TRIBUNAL DE CONTAS DA UNIÃO > infrações penais comuns de Ministros",
@@ -49907,16 +45855,10 @@
   {
     "termo": "TRIBUNAL DE CONTAS DA UNIÃO > nomeação pelo Presidente da República",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "73"
     ]
-  },
-  {
-    "termo": "TRIBUNAL DE CONTAS DA UNIÃO > nomeação pelo Presidente da República",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
   },
   {
     "termo": "TRIBUNAL DE CONTAS DA UNIÃO > prerrogativas e garantias dos Ministros",
@@ -49937,16 +45879,10 @@
   {
     "termo": "TRIBUNAL DE CONTAS DA UNIÃO > prestação de informações",
     "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "",
+    "lei": "CF",
     "artigos": [
       "71"
     ]
-  },
-  {
-    "termo": "TRIBUNAL DE CONTAS DA UNIÃO > prestação de informações",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": []
   },
   {
     "termo": "TRIBUNAL DE CONTAS DA UNIÃO > relatório de atividades",
@@ -50128,14 +46064,6 @@
     "lei": "CF",
     "artigos": [
       "96"
-    ]
-  },
-  {
-    "termo": "TRIBUNAL DE JUSTIÇA",
-    "etiqueta": "ÍNDICE CF/CP/CPP",
-    "lei": "CF",
-    "artigos": [
-      "125"
     ]
   },
   {

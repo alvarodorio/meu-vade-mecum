@@ -83,11 +83,12 @@ Alvaro não é programador — desenvolveu o projeto com auxílio de IAs. Prefer
 
 ## Estado atual
 
-- **v4.0 funcional e instalada no Chrome**
+- **v4.1.1** (11/12/2026): correções da v4.1 concluídas, replanejamento aprovado
 - OCR concluído: `data/indice-remissivo-bruto.txt` cobre páginas 1371–1446 (A–Z, sem lacunas)
-- Transformação concluída: `data/indice-remissivo.json` com 6.451 entradas (CP, CPP, CF, CTB, CPM, LEP, Súmulas STF/STJ, OAB)
+- Transformação: `data/indice-remissivo.json` com 5.806 entradas (OAB separada em `indice-remissivo-oab.json`); zero entradas sem lei fora os "Vide"
 - JSON carregado no storage via `admin/carregar-indice.html`; aba Índice funcional com navegação end-to-end
 - Navegação de artigos usa duplo fragmento de texto (`Art. N -` e `Art. N.`) para suportar tanto o CP quanto as demais leis
 - Pendente: redesenhar seção "Importar" do popup para remissões personalizadas do usuário
 - Pendente: funcionalidade de edição de leis na aba Gerenciar
 - Repositório GitHub público: alvarodorio/meu-vade-mecum
+- **11/12/2026:** replanejamento do portal do Planalto aprovado. Próxima versão: v4.2 Descoberta de leis. Ver `docs/plano-execucao.md` e `docs/pesquisa-portal-legislacao-2026-11.md`.
