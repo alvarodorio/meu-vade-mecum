@@ -13,51 +13,61 @@ diretamente no campo "Importar Dados da IA" na aba Gerenciar.
 import json
 import re
 
-INPUT_FILE = (
-    r"C:\Users\AlvaroSouzaJr\OneDrive - Macher Serviços em Tecnologia LTDA"
-    r"\Documentos\Pessoal\Claude-projects\Meu Vade Mecum\data\indice-remissivo-bruto.txt"
-)
-OUTPUT_FILE = (
-    r"C:\Users\AlvaroSouzaJr\OneDrive - Macher Serviços em Tecnologia LTDA"
-    r"\Documentos\Pessoal\Claude-projects\Meu Vade Mecum\data\indice-remissivo.json"
-)
-OUTPUT_OAB_FILE = (
-    r"C:\Users\AlvaroSouzaJr\OneDrive - Macher Serviços em Tecnologia LTDA"
-    r"\Documentos\Pessoal\Claude-projects\Meu Vade Mecum\data\indice-remissivo-oab.json"
-)
+import os
+
+_BASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data')
+INPUT_FILE      = os.path.join(_BASE, 'indice-remissivo-bruto.txt')
+OUTPUT_FILE     = os.path.join(_BASE, 'indice-remissivo.json')
+OUTPUT_OAB_FILE = os.path.join(_BASE, 'indice-remissivo-oab.json')
 
 ETIQUETA = "ÍNDICE CF/CP/CPP"
 
 # ─────────────────────────────────────────────
 # Mapeamento de expressões → sigla de lei
 # ─────────────────────────────────────────────
+# Siglas reconhecidas com ou sem "do/da" antes (", CPP", "art. 25 CP", "da CF").
+# Nomes por extenso também. Vale a ÚLTIMA lei citada no trecho (a referência
+# costuma terminar com a lei: "art. 94; 107, I ... da CF").
 LAW_RULES = [
-    (r'\bdo\s+CPP\b',                   'CPP'),
-    (r'\bdo\s+CPM\b',                   'CPM'),
-    (r'\bda\s+CF\b',                    'CF'),
-    (r'\bdo\s+ADCT\b',                  'CF'),   # ADCT integra a CF
-    (r'\bdo\s+CTB\b',                   'CTB'),
-    (r'\bda\s+LEP\b',                   'LEP'),
-    (r'\bdo\s+CP\b',                    'CP'),
-    (r'\bdo\s+STF\b',                   'STF'),
-    (r'\bdo\s+STJ\b',                   'STJ'),
-    (r'\bdo\s+STM\b',                   'STM'),
-    (r'\bdo\s+TFR\b',                   'TFR'),
-    (r'\bdo\s+TRF\b',                   'TRF'),
-    (r'\bdo\s+Cód\.\s*Ética\s+OAB\b',  'OAB'),
-    (r'\bda\s+OAB\b',                   'OAB'),
+    (r'\bCód\.\s*Ética\s+(?:da\s+)?OAB\b',               'OAB'),
+    (r'\bCódigo\s+de\s+Processo\s+Penal\b',              'CPP'),
+    (r'\bCódigo\s+Penal\s+Militar\b',                    'CPM'),
+    (r'\bCódigo\s+Penal\b(?!\s+Militar)',                'CP'),
+    (r'\bConstituição(?:\s+Federal)?\b',                 'CF'),
+    (r'\bCódigo\s+de\s+Trânsito(?:\s+Brasileiro)?\b',    'CTB'),
+    (r'\bLei\s+de\s+Execução\s+Penal\b',                 'LEP'),
+    (r'\bCódigo\s+de\s+Defesa\s+do\s+Consumidor\b', 'CDC'),
+    (r'\bCDC\b',  'CDC'),
+    (r'\bCPP\b',  'CPP'),
+    (r'\bCPM\b',  'CPM'),
+    (r'\bADCT\b', 'CF'),   # ADCT integra a CF
+    (r'\bCF\b',   'CF'),
+    (r'\bCTB\b',  'CTB'),
+    (r'\bLEP\b',  'LEP'),
+    (r'\bCP\b',   'CP'),
+    (r'\bSTF\b',  'STF'),
+    (r'\bSTJ\b',  'STJ'),
+    (r'\bSTM\b',  'STM'),
+    (r'\bTFR\b',  'TFR'),
+    (r'\bTRF\b',  'TRF'),
+    (r'\bOAB\b',  'OAB'),
 ]
+
+EXTRAVAGANTE = r'\b(Lei\s+(?:n[º°o]\.?\s*)?[\d\.]+/\d+|LC\s+[\d\.]+(?:/\d+)?|Dec\.\s+[\d\.]+(?:/\d+)?)'
 
 
 def identify_law(text):
+    """Retorna a lei citada por último no trecho (ou None)."""
+    best = None  # (posição, sigla)
     for pattern, law in LAW_RULES:
-        if re.search(pattern, text, re.IGNORECASE):
-            return law
-    # Leis extravagantes: "Lei 9.455/1997", "LC 105/2001", "Dec. 6.488/2008"
-    m = re.search(r'\b(Lei\s+[\d\.]+/\d+|LC\s+[\d\.]+(?:/\d+)?|Dec\.\s+[\d\.]+(?:/\d+)?)', text)
-    if m:
-        return m.group(1).strip()
-    return None
+        for m in re.finditer(pattern, text):
+            if best is None or m.start() > best[0]:
+                best = (m.start(), law)
+    for m in re.finditer(EXTRAVAGANTE, text):
+        if best is None or m.start() > best[0]:
+            sig = re.sub(r'\s+n[º°o]\.?\s*', ' ', m.group(1).strip())  # "Lei n° 9.099" → "Lei 9.099"
+            best = (m.start(), sig)
+    return best[1] if best else None
 
 
 def extract_articles(text):
@@ -153,17 +163,26 @@ def parse_bullet(content, current_term):
     termo = f"{current_term} > {sub_desc}" if sub_desc else current_term
 
     # Divide referências por ";" para separar leis diferentes
-    entries = []
+    parts = []
     for part in re.split(r';\s*', refs_text):
         part = part.strip()
-        if not part:
+        if part:
+            parts.append([identify_law(part), extract_articles(part)])
+
+    # Parte sem lei herda a lei da próxima parte que tiver (ex.: "art. 94; 107, I, da CF"),
+    # ou, na falta, da anterior.
+    for i, pr in enumerate(parts):
+        if pr[0]:
             continue
-        law      = identify_law(part)
-        articles = extract_articles(part)
+        nxt = next((q[0] for q in parts[i + 1:] if q[0]), None)
+        prv = next((q[0] for q in reversed(parts[:i]) if q[0]), None)
+        pr[0] = nxt or prv
 
-        if not law and not articles:
-            continue  # referência não reconhecida — pula
-
+    tem_artigos = any(a for _, a in parts)
+    entries = []
+    for law, articles in parts:
+        if not articles and (tem_artigos or not law):
+            continue  # trecho só com a lei (já herdada) ou não reconhecido
         entries.append({
             "termo":    termo,
             "etiqueta": ETIQUETA,
@@ -212,6 +231,26 @@ def main():
             else:
                 skipped += 1
 
+    # Remove duplicatas exatas (ex.: ANPP aparecia com lei="" e lei="CPP")
+    vistos, unicos = set(), []
+    for e in result:
+        chave = (e['termo'], e['lei'], tuple(e['artigos']))
+        if chave not in vistos:
+            vistos.add(chave)
+            unicos.append(e)
+    duplicatas = len(result) - len(unicos)
+    result = unicos
+
+    # Correções manuais: o próprio Vade Mecum omite a lei nestas remissões
+    CORRECOES = {
+        ('COMPETÊNCIA > limite territorial incerto', '70'):        'CPP',
+        ('CRIMES CONTRA A PAZ PÚBLICA > milícia privada', '288-A'): 'CP',
+        ('INJÚRIA', '140'):                                        'CP',
+    }
+    for e in result:
+        if not e['lei'] and e['artigos']:
+            e['lei'] = CORRECOES.get((e['termo'], e['artigos'][0]), '')
+
     oab     = [e for e in result if e['lei'] == 'OAB']
     restante = [e for e in result if e['lei'] != 'OAB']
 
@@ -227,6 +266,8 @@ def main():
     print(f"  Bullets processados : {total_bullets}")
     print(f"  Entradas geradas    : {len(restante)}  (indice-remissivo.json)")
     print(f"  Entradas OAB        : {len(oab)}  (indice-remissivo-oab.json)")
+    print(f"  Duplicatas removidas: {duplicatas}")
+    print(f"  Sem lei             : {sum(1 for e in restante if not e['lei'])}")
     print(f"  Bullets ignorados   : {skipped}  (referências não reconhecidas)")
     print("=" * 55)
 

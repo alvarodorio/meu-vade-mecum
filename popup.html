@@ -47,6 +47,15 @@
   </div>
 
   <div id="tela-gerenciar" class="tela hidden">
+    <div id="descobrir-lei" style="background:#eef6ff; border:1px solid #b6d4fe; border-radius:4px; padding:6px; margin-bottom:8px;">
+      <div style="font-size:12px; font-weight:bold; margin-bottom:4px;">Descobrir lei ordinária no Planalto</div>
+      <div style="display:flex; gap:4px;">
+        <input type="text" id="desc-numero" placeholder="Número (ex: 10826)" style="flex:2;">
+        <input type="number" id="desc-ano" placeholder="Ano" style="flex:1;">
+        <button id="btn-descobrir" class="btn" style="flex:1; background:#0d6efd;">Buscar</button>
+      </div>
+      <div id="desc-status" style="font-size:11px; color:#555; margin-top:4px;"></div>
+    </div>
     <input type="text" id="nova-sigla" placeholder="Sigla (ex: LJE)">
     <input type="text" id="novo-nome" placeholder="Nome (ex: Lei dos Juizados)">
     <input type="text" id="nova-url" placeholder="URL Compilada do Planalto">
@@ -62,6 +71,7 @@
     </div>
   </div>
 
+  <script src="descobrir-lei.js"></script>
   <script src="popup.js"></script>
 </body>
 </html>

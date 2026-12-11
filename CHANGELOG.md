@@ -6,6 +6,30 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.0.0/) e o 
 
 ---
 
+## [4.2.0] — 2026-12-11
+
+### Adicionado
+- **Descoberta de leis ordinárias** na aba Gerenciar: informe número e ano e a extensão consulta o índice anual do Planalto, acha o link oficial e preenche sigla, nome e URL. Avisa se a lei já estiver cadastrada e mostra a ementa
+- `descobrir-lei.js`: mapa dos padrões de URL dos índices anuais (de antes de 1960 até os mandatos futuros) e leitura do índice com decodificação windows-1252
+- Permissão de host restrita a `https://www.planalto.gov.br/*`; a rede só é usada no clique
+
+---
+
+## [4.1.1] — 2026-12-11
+
+### Corrigido
+- **URL do Estatuto do Desarmamento** dava 404 (`l10826.htm`); corrigida para `l10.826.htm`. Quem já tinha o ED salvo no storage recebe a correção automaticamente ao abrir o popup
+- **Entradas sem lei no índice: 284 → 0** (restam apenas os 33 "Vide"). O script agora reconhece sigla sem "do/da" (", CPP", "art. 25 CP"), nomes por extenso, CDC e "Lei nº", usa a última lei citada no trecho e faz a lei se propagar entre referências separadas por ";"
+- **Duplicatas removidas** (369, incluindo o ANPP com `lei=""`)
+- "Vide" para lei não cadastrada e sem termo no índice agora mostra aviso em vez de busca vazia
+
+### Alterado
+- `scripts/transform-ocr-to-json.py` usa caminhos relativos (antes apontava para a máquina antiga)
+- Índice regenerado: 5.806 entradas (+ 205 OAB)
+- Plano de execução reordenado após o replanejamento do portal do Planalto (descoberta de leis antecipada para v4.2)
+
+---
+
 ## [4.1.0] — 2026-05-24
 
 ### Adicionado

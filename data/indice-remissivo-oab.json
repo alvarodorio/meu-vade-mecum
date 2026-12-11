@@ -58,6 +58,30 @@
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "OAB",
     "artigos": [
+      "2"
+    ]
+  },
+  {
+    "termo": "ADVOGADO > independência",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "8"
+    ]
+  },
+  {
+    "termo": "ADVOGADO > independência",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "11"
+    ]
+  },
+  {
+    "termo": "ADVOGADO > independência",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
       "24"
     ]
   },
@@ -100,6 +124,12 @@
     "artigos": [
       "19"
     ]
+  },
+  {
+    "termo": "ADVOGADO",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": []
   },
   {
     "termo": "ARQUIVAMENTO LIMINAR > admissibilidade",
@@ -736,11 +766,398 @@
     ]
   },
   {
+    "termo": "INSTRUÇÃO CRIMINAL",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "18"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > MANDATO JUDICIAL",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "15"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > MANDATO JUDICIAL",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "10"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > MANDATO JUDICIAL",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "3"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > MANDATO JUDICIAL",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "12"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > MANDATO JUDICIAL",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "16"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > MANDATO JUDICIAL",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "26"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > MEDIAÇÃO, CONCILIAÇÃO E ARBITRAGEM",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "31"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > MEDIAÇÃO, CONCILIAÇÃO E ARBITRAGEM",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "2"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > MEDIAÇÃO, CONCILIAÇÃO E ARBITRAGEM",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "48"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > MEDIAÇÃO, CONCILIAÇÃO E ARBITRAGEM",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "51"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > MEDIAÇÃO, CONCILIAÇÃO E ARBITRAGEM",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "36"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > NOTIFICAÇÃO (OAB)",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "59"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > NOTIFICAÇÃO (OAB)",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "65"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > OAB",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "29"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > OAB",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "16"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > ÓRGÃOS",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "4"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > ÓRGÃOS",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "29"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > ÓRGÃOS",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "11"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > ÓRGÃOS",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "81"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > ÓRGÃOS",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "75"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > ÓRGÃOS",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "44"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > ÓRGÃOS",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "71"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > PRAZO (OAB)",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "64"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > PRAZO (OAB)",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "60"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > PRAZO (OAB)",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "59"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > PRESTAÇÃO DE CONTAS (conclusão da causa",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "12"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > PROCESSO DISCIPLINAR (OAB)",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "59"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > PROCESSO DISCIPLINAR (OAB)",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "66"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > PROCESSO DISCIPLINAR (OAB)",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "64"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > PROCESSO DISCIPLINAR (OAB)",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "51"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > PROCESSO DISCIPLINAR (OAB)",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "55"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > PROCESSO DISCIPLINAR (OAB)",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "58"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > PROCESSO DISCIPLINAR (OAB)",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "67"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > PROCESSO DISCIPLINAR (OAB)",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "60"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > PROCESSO DISCIPLINAR (OAB)",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "63"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > PROCURAÇÃO",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "14"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > PROCURAÇÃO",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "26"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > REABILITAÇÃO (OAB)",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "69"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "67"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > REGULAMENTO GERAL DO ESTATUTO DA ADVOCACIA E DA OAB",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "8"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > REGULAMENTO GERAL DO ESTATUTO DA ADVOCACIA E DA OAB",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "11"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > REGULAMENTO GERAL DO ESTATUTO DA ADVOCACIA E DA OAB",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "1"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > REGULAMENTO GERAL DO ESTATUTO DA ADVOCACIA E DA OAB",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "121",
+      "122",
+      "123",
+      "124",
+      "125",
+      "126",
+      "127"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > REGULAMENTO GERAL DO ESTATUTO DA ADVOCACIA E DA OAB",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "50"
+    ]
+  },
+  {
     "termo": "INSTRUÇÃO CRIMINAL > REGULAMENTO GERAL DO ESTATUTO DA ADVOCACIA E DA OAB",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "OAB",
     "artigos": [
       "42-104"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > REGULAMENTO GERAL DO ESTATUTO DA ADVOCACIA E DA OAB",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "78",
+      "79",
+      "80",
+      "81",
+      "82",
+      "83",
+      "84",
+      "85"
     ]
   },
   {
@@ -758,6 +1175,288 @@
       "112",
       "113",
       "114"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > REGULAMENTO GERAL DO ESTATUTO DA ADVOCACIA E DA OAB",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "15"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > REGULAMENTO GERAL DO ESTATUTO DA ADVOCACIA E DA OAB",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "128",
+      "129",
+      "130",
+      "131",
+      "132",
+      "133",
+      "134",
+      "135",
+      "136",
+      "137",
+      "138",
+      "139"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > REGULAMENTO GERAL DO ESTATUTO DA ADVOCACIA E DA OAB",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "27"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > REGULAMENTO GERAL DO ESTATUTO DA ADVOCACIA E DA OAB",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "32",
+      "33",
+      "34",
+      "35",
+      "36"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > REGULAMENTO GERAL DO ESTATUTO DA ADVOCACIA E DA OAB",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > REGULAMENTO GERAL DO ESTATUTO DA ADVOCACIA E DA OAB",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > REGULAMENTO GERAL DO ESTATUTO DA ADVOCACIA E DA OAB",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > REGULAMENTO GERAL DO ESTATUTO DA ADVOCACIA E DA OAB",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "115",
+      "116",
+      "117",
+      "118",
+      "119",
+      "120"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > REINCIDÊNCIA",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "37"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "4"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÕES COM CLIENTE",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "23"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÕES COM CLIENTE",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "12"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÕES COM CLIENTE",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "13"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÕES COM CLIENTE",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "24"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÕES COM CLIENTE",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "9"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÕES COM CLIENTE",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "18"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÕES COM CLIENTE",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "20"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÕES COM CLIENTE",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "25"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÕES COM CLIENTE",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "14"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÕES COM CLIENTE",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "16"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÕES COM CLIENTE",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "21"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÕES COM CLIENTE",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "26"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÕES COM COLEGAS",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "28"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÕES COM COLEGAS",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "29"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > RELAÇÕES COM COLEGAS",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "27"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > REPRESENTAÇÃO (OAB)",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "58"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > REPRESENTAÇÃO (OAB)",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "59"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > REPRESENTAÇÃO (OAB)",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "55"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL > REPRESENTAÇÃO (OAB)",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "57"
+    ]
+  },
+  {
+    "termo": "INSTRUÇÃO CRIMINAL",
+    "etiqueta": "ÍNDICE CF/CP/CPP",
+    "lei": "OAB",
+    "artigos": [
+      "68"
     ]
   },
   {
@@ -796,7 +1495,9 @@
     "termo": "SIGILO PROFISSIONAL > conflito de interesse",
     "etiqueta": "ÍNDICE CF/CP/CPP",
     "lei": "OAB",
-    "artigos": []
+    "artigos": [
+      "20"
+    ]
   },
   {
     "termo": "SIGILO PROFISSIONAL > depoimento",
