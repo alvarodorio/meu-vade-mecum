@@ -55,10 +55,13 @@ Status possíveis: `[ ]` pendente · `[→]` em andamento · `[x]` concluído
 
 ## v4.2 — Descoberta de leis (antiga v5.0, antecipada)
 
-- [ ] Verificar API do LexML / normas.leg.br antes de decidir a fonte (revisitar `docs/arquitetura.md`)
-- [ ] Fluxo: usuário informa tipo, número e ano → extensão abre o índice do ano no Planalto, acha o link e preenche o cadastro
-- [ ] Permissão de host `planalto.gov.br` no `manifest.json`; rede só no momento da descoberta, requisições espaçadas
-- [ ] Commit + CHANGELOG.md
+- [x] Verificar a API do LexML/normas.leg.br: **descartada**, porque está atrás de uma verificação anti-robô do Senado. Fonte: índice anual do Planalto (registrado em `docs/arquitetura.md`)
+- [x] Fluxo: o usuário informa número e ano; a extensão lê o índice do ano, acha o link e preenche sigla, nome e URL (`descobrir-lei.js` + aba Gerenciar)
+- [x] Permissão de host `planalto.gov.br`; rede só no clique, uma requisição por busca
+- [x] Testes das funções puras no Node (padrões de URL por ano, links relativos e em maiúsculas, número inexistente)
+- [x] Commit + CHANGELOG.md
+- [ ] **Alvaro:** testar no Chrome com 10826/2003, 9099/1995, 15580/2026 e um número inexistente (o Chrome vai pedir para aceitar a nova permissão de site)
+- [ ] Depois: suportar Lei Complementar, Decreto e Decreto-Lei (outros índices)
 
 ## v4.3 — Atalho na barra de endereço (`chrome.omnibox`)
 

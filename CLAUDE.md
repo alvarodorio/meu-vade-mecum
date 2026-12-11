@@ -40,7 +40,7 @@ Extensão Chrome chamada **"Busca Rápida de Leis"** (Meu Vade Mecum), desenvolv
 
 ## Decisões arquiteturais importantes
 
-- A extensão **não faz requisições externas** — tudo é local via `chrome.storage.local`
+- A extensão é local via `chrome.storage.local`; a única requisição externa é a descoberta de leis (v4.2), feita no índice anual do Planalto e só no clique do usuário
 - A busca usa o recurso nativo do Chrome `#:~:text=` para posicionar no artigo
 - O CP (Decreto-Lei 2.848) usa hífen como separador (`Art. 21 -`); outras leis usam ponto (`Art. 18.`) — isso está tratado na função `dispararLinkArtigo()`
 - O campo `limite` nas leis é opcional — se ausente, a trava de artigo inválido não é acionada
@@ -83,7 +83,7 @@ Alvaro não é programador — desenvolveu o projeto com auxílio de IAs. Prefer
 
 ## Estado atual
 
-- **v4.1.1** (11/12/2026): correções da v4.1 concluídas, replanejamento aprovado
+- **v4.2.0** (11/12/2026): descoberta de leis ordinárias no Planalto (`descobrir-lei.js`); antes disso, v4.1.1 fechou as correções da v4.1
 - OCR concluído: `data/indice-remissivo-bruto.txt` cobre páginas 1371–1446 (A–Z, sem lacunas)
 - Transformação: `data/indice-remissivo.json` com 5.806 entradas (OAB separada em `indice-remissivo-oab.json`); zero entradas sem lei fora os "Vide"
 - JSON carregado no storage via `admin/carregar-indice.html`; aba Índice funcional com navegação end-to-end
@@ -91,4 +91,4 @@ Alvaro não é programador — desenvolveu o projeto com auxílio de IAs. Prefer
 - Pendente: redesenhar seção "Importar" do popup para remissões personalizadas do usuário
 - Pendente: funcionalidade de edição de leis na aba Gerenciar
 - Repositório GitHub público: alvarodorio/meu-vade-mecum
-- **11/12/2026:** replanejamento do portal do Planalto aprovado. Próxima versão: v4.2 Descoberta de leis. Ver `docs/plano-execucao.md` e `docs/pesquisa-portal-legislacao-2026-11.md`.
+- **11/12/2026:** replanejamento do portal do Planalto aprovado. Próxima versão: v4.3 Omnibox (v4.2 Descoberta feita). Ver `docs/plano-execucao.md` e `docs/pesquisa-portal-legislacao-2026-11.md`.

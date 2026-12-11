@@ -6,6 +6,15 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.0.0/) e o 
 
 ---
 
+## [4.2.0] — 2026-12-11
+
+### Adicionado
+- **Descoberta de leis ordinárias** na aba Gerenciar: informe número e ano e a extensão consulta o índice anual do Planalto, acha o link oficial e preenche sigla, nome e URL. Avisa se a lei já estiver cadastrada e mostra a ementa
+- `descobrir-lei.js`: mapa dos padrões de URL dos índices anuais (de antes de 1960 até os mandatos futuros) e leitura do índice com decodificação windows-1252
+- Permissão de host restrita a `https://www.planalto.gov.br/*`; a rede só é usada no clique
+
+---
+
 ## [4.1.1] — 2026-12-11
 
 ### Corrigido

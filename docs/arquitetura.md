@@ -36,6 +36,16 @@ Todos os dados ficam no `chrome.storage.local` — banco de dados interno do nav
 
 A API do Senado resolve um problema diferente: descobrir a URL de uma lei a partir do seu número quando o usuário não a cadastrou previamente. Na nossa arquitetura, o usuário cadastra manualmente a URL compilada, garantindo que sempre apontem para a versão limpa do texto. Integrar a API adicionaria complexidade assíncrona e quebraria o funcionamento offline sem benefício real para o caso de uso.
 
+## Descoberta de leis no Planalto (v4.2, decisão de 11/12/2026)
+
+A premissa acima ("achar a URL é fácil") caiu em 13/11/2026, quando o novo portal do Planalto fez as leis sumirem do Google. A v4.2 passou a consultar a rede, com estas regras:
+
+- **Fonte:** o índice anual de leis ordinárias do próprio Planalto (`urlIndiceAno()` em `descobrir-lei.js` mapeia o padrão de URL por faixa de anos). O LexML foi descartado: em 11/12/2026 a API respondia com uma verificação anti-robô do Senado, que exige JavaScript e não funciona a partir de uma extensão.
+- **Quando:** só quando o usuário clica em "Buscar" na aba Gerenciar. Uma requisição por busca. O uso diário (busca por artigo e índice) continua offline.
+- **Permissão:** `host_permissions` restrita a `https://www.planalto.gov.br/*`.
+- **Codificação:** as páginas antigas vêm em windows-1252; o HTML é decodificado manualmente.
+- **Limite:** só leis ordinárias nesta versão. Decretos, LCs e decretos-lei ficam para depois.
+
 ## Limitação conhecida: Text Fragments
 
 O recurso `#:~:text=` não aceita condicionais — não é possível tentar um padrão e, se falhar, tentar outro. Por isso o mapeamento de sufixo (hífen vs. ponto) é feito no lado do código, por lei. Seria possível criar um Content Script que injeta código na página do Planalto para fazer buscas mais sofisticadas, mas isso exigiria permissões adicionais de leitura de sites e tornaria a extensão mais pesada e invasiva.

@@ -73,6 +73,46 @@ document.querySelectorAll('.aba-btn').forEach(btn => {
   });
 });
 
+// --- v4.2: DESCOBERTA DE LEIS NO PLANALTO ---
+document.getElementById('btn-descobrir').addEventListener('click', async () => {
+  const numero = document.getElementById('desc-numero').value.trim();
+  const ano = document.getElementById('desc-ano').value.trim();
+  const status = document.getElementById('desc-status');
+  const btn = document.getElementById('btn-descobrir');
+  if (!numero.replace(/\D/g, '') || !ano) { status.textContent = 'Informe número e ano.'; return; }
+
+  btn.disabled = true;
+  status.style.color = '#555';
+  status.textContent = 'Consultando o índice do Planalto...';
+  try {
+    const { urlIndice, achado } = await buscarLeiNoPlanalto(numero, ano);
+    if (!achado) {
+      status.style.color = '#b45309';
+      status.innerHTML = '';
+      status.append(`Lei ${formatarNumero(numero)} não encontrada no índice de ${ano}. `);
+      const a = document.createElement('a');
+      a.href = urlIndice; a.target = '_blank'; a.textContent = 'Abrir o índice';
+      status.append(a);
+      return;
+    }
+    const sug = sugestaoCadastro(numero, ano, achado);
+    const jaExiste = minhasLeis.find(l => l.url.toLowerCase() === sug.url.toLowerCase());
+    document.getElementById('nova-sigla').value = sug.sigla;
+    document.getElementById('novo-nome').value = sug.nome;
+    document.getElementById('nova-url').value = sug.url;
+    document.getElementById('novo-limite').value = '';
+    document.getElementById('nova-sigla').dispatchEvent(new Event('input'));
+    status.style.color = '#166534';
+    status.textContent = (jaExiste ? `Atenção: já cadastrada como ${jaExiste.sigla}. ` : 'Encontrada. Revise a sigla e clique em "Adicionar Lei". ')
+      + (achado.ementa ? `Ementa: ${achado.ementa.slice(0, 160)}${achado.ementa.length > 160 ? '...' : ''}` : '');
+  } catch (e) {
+    status.style.color = '#b91c1c';
+    status.textContent = e.message;
+  } finally {
+    btn.disabled = false;
+  }
+});
+
 // --- RASCUNHO AUTOMÁTICO ---
 const formCampos = ['nova-sigla', 'novo-nome', 'nova-url', 'novo-limite'];
 formCampos.forEach(id => {
