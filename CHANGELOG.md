@@ -6,6 +6,20 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.0.0/) e o 
 
 ---
 
+## [4.3.0] — 2026-12-11
+
+### Adicionado
+- **Atalho na barra de endereço:** digite `lei`, espaço e o comando: `cp 121`, `cpp art 28-A`, `9099/95 art 89`, `15580/2026`. Lei cadastrada abre direto no artigo; lei por número/ano não cadastrada é descoberta no índice do Planalto na hora
+- `background.js` (service worker) e `interpretarComando()` em `descobrir-lei.js`
+
+### Alterado
+- Montagem do link do artigo extraída para `montarUrlArtigo()`, compartilhada entre popup e omnibox
+
+### Corrigido
+- Ementa da descoberta de leis não começa mais com sobra de data (".12.2026")
+
+---
+
 ## [4.2.0] — 2026-12-11
 
 ### Adicionado

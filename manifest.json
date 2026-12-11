@@ -1,7 +1,13 @@
 {
   "manifest_version": 3,
   "name": "Busca Rápida de Leis",
-  "version": "4.2.0",
+  "version": "4.3.0",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "omnibox": {
+    "keyword": "lei"
+  },
   "action": {
     "default_popup": "popup.html"
   },

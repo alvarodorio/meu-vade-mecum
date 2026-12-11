@@ -135,25 +135,7 @@ function dispararLinkArtigo(sigla, artigoStr, urlForcada = null) {
     return;
   }
 
-  let buscaStr = artigoStr.toString().trim();
-  // "337-A a 337-D" → navega para o primeiro artigo da faixa
-  const faixa = buscaStr.match(/^(\d+(?:-[A-Z])?)\s+a\s+/i);
-  if (faixa) buscaStr = faixa[1];
-  let num = parseInt(buscaStr);
-
-  if (num > 0 && num <= 9 && !buscaStr.includes('º')) buscaStr += 'º';
-
-  let urlFinal;
-  const temSufixo = buscaStr.includes('-') || buscaStr.includes('º');
-  if (temSufixo) {
-    // Artigo com letra (28-A) ou ordinal (5º): sem pontuação final, match de prefixo
-    urlFinal = `${lei.url}#:~:text=${encodeURIComponent('Art. ' + buscaStr)}`;
-  } else {
-    // Tenta traço (CP) e ponto (demais leis) — Chrome usa o primeiro que encontrar
-    const t1 = encodeURIComponent(`Art. ${buscaStr} -`);
-    const t2 = encodeURIComponent(`Art. ${buscaStr}.`);
-    urlFinal = `${lei.url}#:~:text=${t1}&text=${t2}`;
-  }
+  const urlFinal = montarUrlArtigo(lei.url, artigoStr);
   chrome.tabs.create({ url: urlFinal });
 }
 
