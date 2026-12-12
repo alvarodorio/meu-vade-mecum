@@ -127,7 +127,7 @@ formCampos.forEach(id => {
 });
 
 // --- MOTOR CENTRAL DE ABERTURA DE LINKS ---
-function dispararLinkArtigo(sigla, artigoStr, urlForcada = null) {
+async function dispararLinkArtigo(sigla, artigoStr, urlForcada = null) {
   const lei = urlForcada ? { url: urlForcada } : minhasLeis.find(l => l.sigla.toUpperCase() === sigla.toUpperCase());
   
   if (!lei) {
@@ -135,7 +135,7 @@ function dispararLinkArtigo(sigla, artigoStr, urlForcada = null) {
     return;
   }
 
-  const urlFinal = montarUrlArtigo(lei.url, artigoStr);
+  const urlFinal = await resolverUrlArtigo(lei.url, artigoStr);
   chrome.tabs.create({ url: urlFinal });
 }
 

@@ -111,12 +111,112 @@ function montarUrlArtigo(urlLei, artigoStr) {
   const faixa = buscaStr.match(/^(\d+(?:-[A-Z])?)\s+a\s+/i); // "337-A a 337-D" → primeiro
   if (faixa) buscaStr = faixa[1];
   const num = parseInt(buscaStr, 10);
-  if (num > 0 && num <= 9 && !buscaStr.includes('º')) buscaStr += 'º';
-  if (buscaStr.includes('-') || buscaStr.includes('º')) {
-    return `${urlLei}#:~:text=${encodeURIComponent('Art. ' + buscaStr)}`;
+  // Artigos 1 a 9: o Planalto escreve "Art. 1º", "Art. 1o" (letra o) ou "Art. 1°" conforme a lei
+  if (num > 0 && num <= 9 && /^\d$/.test(buscaStr)) {
+    return `${urlLei}#:~:text=${['º', 'o', '°'].map(o => encodeURIComponent(`Art. ${buscaStr}${o}`)).join('&text=')}`;
+  }
+  // Na sintaxe de Text Fragment o hífen é especial (prefixo-/-sufixo): precisa ir como %2D,
+  // senão "Art. 28-A" e "Art. 121 -" invalidam o fragmento (bug achado em 11/12/2026).
+  const enc = (x) => encodeURIComponent(x).replace(/-/g, '%2D');
+  if (/^\d{4}$/.test(buscaStr)) buscaStr = `${buscaStr.slice(0, -3)}.${buscaStr.slice(-3)}`; // "Art. 1.072."
+  if (buscaStr.includes('º')) {
+    return `${urlLei}#:~:text=${enc('Art. ' + buscaStr)}`;
+  }
+  // Artigo com letra (121-A): exige a pontuação do título. Text Fragment ignora maiúsculas,
+  // e sem isso "Art. 121-A" casa antes com citações como "art. 121-A deste Código".
+  if (buscaStr.includes('-')) {
+    return `${urlLei}#:~:text=${enc(`Art. ${buscaStr}.`)}&text=${enc(`Art. ${buscaStr} -`)}`;
   }
   // Traço (CP) e ponto (demais leis): o Chrome usa o primeiro que encontrar
-  return `${urlLei}#:~:text=${encodeURIComponent(`Art. ${buscaStr} -`)}&text=${encodeURIComponent(`Art. ${buscaStr}.`)}`;
+  return `${urlLei}#:~:text=${enc(`Art. ${buscaStr} -`)}&text=${enc(`Art. ${buscaStr}.`)}`;
+}
+
+// ── Localização precisa do título do artigo (v4.3.1) ──────────────────────────
+// Text Fragment ignora maiúsculas: "Art. 312." casa antes com a citação "art. 312." de outro
+// artigo. Aqui lemos a própria página e ancoramos no título real (A maiúsculo, fora de trecho
+// riscado), usando como sufixo as palavras que vêm logo depois dele no texto.
+
+function textoVisivelDaLei(html) {
+  return limparTexto(
+    html
+      .replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ')
+      .replace(/<(strike|s|del)\b[\s\S]*?<\/\1>/gi, ' ')   // redações revogadas (riscadas)
+      .replace(/<\/?(sup|sub|span|font|b|i|u|em|strong|a)\b[^>]*>/gi, '') // tags de texto: sem espaço ("1<sup>o</sup>")
+      .replace(/<\/?(p|div|br|td|tr|li|table|h\d|blockquote)\b[^>]*>/gi, ' ¶ ') // fim de bloco: o sufixo não pode atravessar
+      .replace(/&ordm;/gi, 'º').replace(/&deg;/gi, '°').replace(/&ndash;/gi, '–')
+  );
+}
+
+// Retorna { ancora } ou { inicio, sufixo } ou null
+function localizarTitulo(html, artigoStr) {
+  const art = String(artigoStr).trim().toUpperCase().replace(/º|°/g, '');
+  const m0 = art.match(/^(\d+)(?:-([A-Z]))?$/);
+  if (!m0) return null;
+  const [, num, letra] = m0;
+
+  // 1) Âncora do próprio Planalto (name="art312", "art396a")
+  const nomeAncora = `art${num}${letra ? letra.toLowerCase() : ''}`;
+  const reAncora = new RegExp(`<a\\b[^>]*\\bname\\s*=\\s*["']?(${nomeAncora})["'\\s>]`, 'i');
+  const anc = html.match(reAncora);
+  if (anc) return { ancora: anc[1] };
+
+  // 2) Título no texto visível: "Art. 312." · "Art. 121 -" · "Art. 5º Todos" · "Art. 1o O" · "Art. 28-A."
+  const texto = textoVisivelDaLei(html);
+  // Leis longas escrevem "Art. 2.046." (ponto de milhar)
+  const numRe = num.length > 3 ? `${num.slice(0, -3)}\\.?${num.slice(-3)}` : num;
+  const corpo = letra ? `${numRe}-${letra}` : numRe;
+  const reTitulo = new RegExp(`Art\\. ?${corpo}(?:º|°|o)?(?: ?[.–-])?(?= )`, 'g');
+  let m;
+  while ((m = reTitulo.exec(texto)) !== null) {
+    // "Art. 12" não pode ser o começo de "Art. 120": garantido pelo (?= ) e pela pontuação
+    const depois = texto.slice(m.index + m[0].length).trim();
+    const bloco = depois.split('¶')[0].trim();
+    const palavras = bloco.split(' ').filter(Boolean).slice(0, 4);
+    if (palavras.length < 1) continue;
+    return { inicio: m[0], sufixo: palavras.join(' ') };
+  }
+  return null;
+}
+
+function urlComLocalizacao(urlLei, loc) {
+  if (!loc) return null;
+  if (loc.ancora) return `${urlLei}#${loc.ancora}`;
+  const enc = (x) => encodeURIComponent(x).replace(/-/g, '%2D');
+  return `${urlLei}#:~:text=${enc(loc.inicio)},-${enc(loc.sufixo)}`;
+}
+
+const _cacheHtml = {};
+async function baixarHtml(url) {
+  if (_cacheHtml[url]) return _cacheHtml[url];
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), 8000);
+  try {
+    const resp = await fetch(url, { signal: ctrl.signal });
+    if (!resp.ok) return null;
+    const buf = await resp.arrayBuffer();
+    let html = new TextDecoder('windows-1252').decode(buf);
+    if (/charset\s*=\s*["']?utf-8/i.test(html.slice(0, 3000))) html = new TextDecoder('utf-8').decode(buf);
+    _cacheHtml[url] = html;
+    return html;
+  } catch (e) {
+    return null;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+// Melhor URL possível para o artigo; se a página não responder, cai no link simples.
+async function resolverUrlArtigo(urlLei, artigoStr) {
+  if (!artigoStr) return urlLei;
+  let buscaStr = String(artigoStr).trim();
+  const faixa = buscaStr.match(/^(\d+(?:-[A-Z])?)\s+a\s+/i);
+  if (faixa) buscaStr = faixa[1];
+  try {
+    const html = await baixarHtml(urlLei);
+    const precisa = html && urlComLocalizacao(urlLei, localizarTitulo(html, buscaStr));
+    if (precisa) return precisa;
+  } catch (e) { /* segue para o link simples */ }
+  return montarUrlArtigo(urlLei, buscaStr);
 }
 
 // Interpreta o texto digitado após a palavra-chave "lei" na barra de endereço.
@@ -145,5 +245,5 @@ function interpretarComando(texto) {
 }
 
 if (typeof module !== 'undefined') {
-  module.exports = { urlIndiceAno, encontrarLeiNoIndice, sugestaoCadastro, formatarNumero, limparTexto, montarUrlArtigo, interpretarComando };
+  module.exports = { urlIndiceAno, encontrarLeiNoIndice, sugestaoCadastro, formatarNumero, limparTexto, montarUrlArtigo, interpretarComando, localizarTitulo, urlComLocalizacao, textoVisivelDaLei };
 }

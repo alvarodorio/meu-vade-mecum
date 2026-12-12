@@ -6,6 +6,19 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.0.0/) e o 
 
 ---
 
+## [4.3.1] — 2026-12-11
+
+### Corrigido (achados pela trilha de testes no Chrome)
+- **Art. 28-A e outros com letra não abriam**: o hífen não era codificado (`%2D`) e invalidava o Text Fragment
+- **Link caía em citação, não no título** (CP 121-A, CPP 312, CF 5º): o Text Fragment ignora maiúsculas. Agora a extensão lê a página da lei no clique e ancora no título real (A maiúsculo, fora de trecho riscado), usando como sufixo as palavras seguintes do mesmo parágrafo; usa a âncora `#artN` do Planalto quando existe
+- **Artigos 1 a 9 escritos "1o"** (letra o, comum no CPP e CC) não eram encontrados
+- **Artigos com ponto de milhar** ("Art. 1.072.", "Art. 2.046.") não eram encontrados
+
+### Adicionado
+- `tests/`: trilha de testes de navegação por artigo (casos, gerador de links e roteiro de execução no Chrome)
+
+---
+
 ## [4.3.0] — 2026-12-11
 
 ### Adicionado

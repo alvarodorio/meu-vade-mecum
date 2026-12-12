@@ -54,15 +54,15 @@ chrome.omnibox.onInputEntered.addListener(async (texto, disposicao) => {
 
   if (cmd.tipo === 'sigla') {
     const lei = leis.find(l => l.sigla.toUpperCase() === cmd.sigla);
-    if (lei) abrir(montarUrlArtigo(lei.url, cmd.artigo));
+    if (lei) abrir(await resolverUrlArtigo(lei.url, cmd.artigo));
     return;
   }
 
   const cadastrada = acharCadastradaPorNumero(leis, cmd.numero, cmd.ano);
-  if (cadastrada) { abrir(montarUrlArtigo(cadastrada.url, cmd.artigo)); return; }
+  if (cadastrada) { abrir(await resolverUrlArtigo(cadastrada.url, cmd.artigo)); return; }
   try {
     const { urlIndice, achado } = await buscarLeiNoPlanalto(cmd.numero, cmd.ano);
-    abrir(achado ? montarUrlArtigo(achado.url, cmd.artigo) : urlIndice);
+    abrir(achado ? await resolverUrlArtigo(achado.url, cmd.artigo) : urlIndice);
   } catch (e) {
     const u = urlIndiceAno(cmd.ano);
     if (u) abrir(u); // sem resposta: abre o índice do ano para o usuário procurar
